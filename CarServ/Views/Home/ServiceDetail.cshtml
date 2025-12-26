@@ -1,0 +1,105 @@
+﻿@using App.ENTITIES.Concrete
+@model App.ENTITIES.Concrete.Services
+
+@{
+    ViewData["Title"] = "ServiceDetail";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml";
+    var features = ViewBag.Features as List<Feature> ?? new List<Feature>();
+}
+
+<!-- Page Header / Hero -->
+<section class="page-title-bg" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('@Model.ImgPath') center/cover no-repeat; min-height: 400px;">
+    <div class="container py-5 text-white">
+        <div class="row align-items-center min-vh-50">
+            <div class="col-lg-8">
+                <h1 class="display-3 fw-bold" style="color:white">@Model.ServicesName</h1>
+                <p class="lead fs-4 mb-4">
+                    <i class="fas fa-clock text-warning me-2"></i> @Model.DurationInMinutes dəqiqə
+                    <span class="mx-3">|</span>
+                    <i class="fas fa-tag text-success me-2"></i> Qiymət: <strong class="fs-3">@Model.Price AZN</strong>
+                </p>
+               
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<div class="container py-5">
+    <div class="row">
+        <!-- Sol hissə – Mətn və üstünlüklər -->
+        <div class="col-lg-8">
+            <div class="bg-white rounded-3 shadow p-5 mb-5">
+                <h2 class="text-primary mb-4">Xidmət haqqında</h2>
+                <p class="lead text-muted lh-lg">
+                    @Html.Raw(Model.Description.Replace("\n", "<br/>"))
+                </p>
+
+                <hr class="my-5">
+
+                <h3 class="text-primary mb-4">
+                    <i class="fas fa-check-circle text-success me-3"></i>
+                    Bu xidmətin üstünlükləri
+                </h3>
+                <div class="row">
+
+                    @if (features.Any())
+                    {
+                        @foreach (var feature in features)
+                        {
+                           
+                        
+
+                    
+                        <div class="col-md-6 mb-3">
+                            <i class="fas fa-check text-success me-3"></i>
+                            <strong>@feature.Title</strong>
+                        </div>
+                    }}
+                </div>
+
+                <div class="mt-5 p-4 bg-light rounded border-start border-danger border-5">
+                    <h5><i class="fas fa-info-circle text-danger me-2"></i> Əlavə məlumat</h5>
+                    <ul class="mb-0">
+                        <li>Xidmət növü: <strong>@Model.ServiceType</strong></li>
+                        <li>Müddət: <strong>@Model.DurationInMinutes dəqiqə</strong></li>
+                        <li>Qiymətə daxildir: orijinal ehtiyat hissələri və əmək haqqı</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sağ hissə – Digər xidmətlər -->
+        <div class="col-lg-4">
+            <div class="sticky-top" style="top: 100px;">
+                <div class="bg-light rounded-3 shadow p-4">
+                    <h4 class="text-center text-primary mb-4">Digər Xidmətlər</h4>
+                    @{
+                        var otherServices = ViewBag.OtherServices as List<App.ENTITIES.Concrete.Services>;
+                    }
+                    @if (otherServices != null && otherServices.Any())
+                    {
+                        @foreach (var service in otherServices.Take(5))
+                        {
+                            <a asp-controller="Home" asp-action="ServiceDetail" asp-route-id="@service.Id"
+                               class="text-decoration-none text-dark d-block mb-3">
+                                <div class="d-flex align-items-center p-3 bg-white rounded shadow-sm p-3 hover-shadow transition">
+                                    <img src="@service.ImgPath" alt="@service.ServicesName"
+                                         class="rounded me-3" style="width: 60px; height: 60px; object-fit: cover;">
+                                    <div>
+                                        <strong>@service.ServicesName</strong>
+                                        <br>
+                                        <small class="text-muted">@service.Price AZN</small>
+                                    </div>
+                                </div>
+                            </a>
+                        }
+                    }
+                  
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+

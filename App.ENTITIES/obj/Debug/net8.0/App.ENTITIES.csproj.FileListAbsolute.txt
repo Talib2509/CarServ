@@ -1,0 +1,15 @@
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\bin\Debug\net8.0\App.ENTITIES.deps.json
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\bin\Debug\net8.0\App.ENTITIES.dll
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\bin\Debug\net8.0\App.ENTITIES.pdb
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\bin\Debug\net8.0\App.CORE.dll
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\bin\Debug\net8.0\App.CORE.pdb
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTITIES.csproj.AssemblyReference.cache
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTITIES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTITIES.AssemblyInfoInputs.cache
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTITIES.AssemblyInfo.cs
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTITIES.csproj.CoreCompileInputs.cache
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTI.1B3C4DC7.Up2Date
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTITIES.dll
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\refint\App.ENTITIES.dll
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\App.ENTITIES.pdb
+C:\Users\Mirtalib\source\repos\CarServ\App.ENTITIES\obj\Debug\net8.0\ref\App.ENTITIES.dll

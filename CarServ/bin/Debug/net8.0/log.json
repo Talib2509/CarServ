@@ -1,0 +1,39 @@
+{
+  "Message": {
+    "MethodName": "UpdateBooking",
+    "LogParameters": [
+      {
+        "Name": "entity",
+        "Value": {
+          "BookingId": 4,
+          "UserId": 5,
+          "UserName": "Mirtalýb Huseynov",
+          "UserEmail": "huseynovmirtalib28@gmail.com",
+          "ServiceDate": "2025-12-10T00:44:00",
+          "ServiceName": "Diagnostic Test",
+          "Description": "Eirmod sed tempor lorem ut dolores. Aliquyam sit sadipscing kasd ipsum. Dolor ea et dolore et at sea ea at dolor, justo ipsum duo rebum sea invidunt voluptua. Eos vero eos vero ea et dolore eirmod et. Dolores diam duo invidunt lorem. Elitr ut dolores magna sit. Sea dolore sanctus sed et. Takimata takimata sanctus sed.",
+          "Status": "Pending"
+        },
+        "Type": "Booking"
+      }
+    ]
+  }
+}
+{
+  "Message": {
+    "MethodName": "Update",
+    "LogParameters": [
+      {
+        "Name": "entity",
+        "Value": {
+          "Id": 6,
+          "Icon": "fa fa-tools fa-3x text-primary flex-shrink-0",
+          "Title": "Modern Equipmentss",
+          "Description": "Diam dolor diam ipsum sit amet diam et eos erat ipsum",
+          "ImgPath": null
+        },
+        "Type": "Feature"
+      }
+    ]
+  }
+}

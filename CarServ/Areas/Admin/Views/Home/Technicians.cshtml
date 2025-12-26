@@ -1,0 +1,296 @@
+﻿@{
+    ViewData["Title"] = "Technicians";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    var technicians = Model as List<App.ENTITIES.Concrete.Technicians>;
+}
+
+<div class="row mb-4">
+    <div class="col-lg-12 d-flex justify-content-between align-items-center">
+        <h1 class="h3 text-gray-800">Technicians Management</h1>
+        <!-- Add New Technician Button -->
+        <button type="button" class="btn btn-success btn-lg shadow-sm" data-bs-toggle="modal" data-bs-target="#addTechnicianModal">
+            <i class="zmdi zmdi-plus zmdi-hc-lg"></i> Add New Technician
+        </button>
+    </div>
+</div>
+
+<div class="card shadow mb-4">
+    <div class="card-body">
+        <div class="table-responsive table-responsive-data2">
+            <table class="table table-data2 table-hover">
+                <thead class="text-primary">
+                    <tr>
+
+                        <th>Photo</th>
+                        <th>Name</th>
+                     
+                        <th>Profession</th>
+
+                        <th width="150">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (technicians != null && technicians.Any())
+                    {
+                        foreach (var tech in technicians)
+                        {
+                            <tr class="tr-shadow">
+
+
+                                <!-- Yumru şəkil (dairəvi, gözəl görünüş) -->
+                                <td>
+                                    <div class="avatar-rounded">
+                                        @if (!string.IsNullOrEmpty(tech.ImgPath))
+                                        {
+                                            <img src="@tech.ImgPath" alt="@tech.Name" class="rounded-circle shadow-sm">
+                                        }
+                                        else
+                                        {
+                                            <img src="/images/no-image.jpg" alt="No image" class="rounded-circle shadow-sm">
+                                        }
+                                    </div>
+                                </td>
+
+                                <td class="font-weight-bold">@tech.Name</td>
+
+                                
+                                <td>@tech.Profesion</td>
+
+                                <td>
+                                    <div class="table-data-feature">
+
+                                        <button type="button" class="item text-info"
+                                                onclick="loadTechnicianDetail(@tech.Id)"
+                                                data-bs-toggle="tooltip" title="View Details">
+                                            <i class="zmdi zmdi-eye"></i>
+                                        </button>
+
+                                        <!-- EDIT -->
+                                        <button type="button" class="item text-warning"
+                                                onclick="loadEditModal(@tech.Id)"
+                                                data-bs-toggle="tooltip" title="Edit">
+                                            <i class="zmdi zmdi-edit"></i>
+                                        </button>
+
+                                        <!-- DELETE -->
+                                        <form asp-action="DeleteTechnician" asp-route-id="@tech.Id" method="post" style="display:inline;"
+                                              onsubmit="return confirm('Are you sure you want to delete @tech.Name?');">
+                                            <button type="submit" class="item text-danger" data-bs-toggle="tooltip" title="Delete">
+                                                <i class="zmdi zmdi-delete"></i>
+                                            </button>
+                                        </form>
+
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="spacer"></tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="8" class="text-center py-5 text-muted">
+                                <i class="zmdi zmdi-account-box-o zmdi-hc-5x"></i><br><br>
+                                Heç bir usta tapılmadı.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Add Technician Modal -->
+<div class="modal fade" id="addTechnicianModal" tabindex="-1" aria-labelledby="addTechnicianModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="CreateTechnician" enctype="multipart/form-data" method="post">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="addTechnicianModalLabel">
+                        <i class="zmdi zmdi-account-plus"></i> Add New Technician
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" name="Name" class="form-control" required placeholder="e.g. Elchin Mammadov" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Profession <span class="text-danger">*</span></label>
+                            <input type="text" name="Profesion" class="form-control" required placeholder="e.g. Engine Specialist" />
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <label class="form-label">Description <span class="text-danger">*</span></label>
+                        <textarea name="Description" class="form-control" rows="4" required placeholder="10 years experience in German cars..."></textarea>
+                    </div>
+                    <div class="mt-3">
+                        <label class="form-label">Photo</label>
+                        <input type="file" name="ImageFile" class="form-control" accept="image/*" />
+                        <small class="text-muted">Recommended size: 300x300px</small>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-success">
+                        <i class="zmdi zmdi-check"></i> Save Technician
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="technicianDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-info text-white">
+                <h5 class="modal-title">Technician Details</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+                <img id="detailImg" src="/images/no-image.jpg" class="rounded-circle shadow mb-4" width="150" height="150" style="object-fit: cover;" />
+                <h4 id="detailName" class="mb-1"></h4>
+                <p class="text-primary fw-bold mb-3" id="detailProfession"></p>
+                <p id="detailDescription" class="text-muted px-5"></p>
+          
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row mb-4">
+    <div class="col-lg-12 d-flex justify-content-between align-items-center">
+        <h1 class="h3 text-gray-800">Technicians Management</h1>
+        <!-- Add New Technician Button -->
+        <button type="button" class="btn btn-success btn-lg shadow-sm" data-bs-toggle="modal" data-bs-target="#addTechnicianModal">
+            <i class="zmdi zmdi-plus zmdi-hc-lg"></i> Add New Technician
+        </button>
+    </div>
+</div>
+
+<!-- EDIT MODAL -->
+<div class="modal fade" id="editTechnicianModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="UpdateTechnician" enctype="multipart/form-data" method="post">
+                @Html.AntiForgeryToken()
+
+                <input type="hidden" name="Id" id="editId" />
+
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title">Usta məlumatlarını redaktə et</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <img id="editCurrentImage" src="/images/no-image.jpg"
+                             class="rounded-circle shadow" width="120" height="120" style="object-fit: cover;" />
+                        <div class="mt-3">
+                            <input type="file" name="ImageFile" class="form-control" accept="image/*" />
+                            <small class="text-muted">Şəkil dəyişmək istəmirsinizsə boş buraxın</small>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label>Ad Soyad <span class="text-danger">*</span></label>
+                            <input type="text" name="Name" id="editName" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Peşə <span class="text-danger">*</span></label>
+                            <input type="text" name="Profesion" id="editProfession" class="form-control" required />
+                        </div>
+                    </div>
+
+                    <div class="mt-3">
+                        <label>Haqqında</label>
+                        <textarea name="Description" id="editDescription" class="form-control" rows="4"></textarea>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Ləğv et</button>
+                    <button type="submit" class="btn btn-warning">Yenilə</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!-- CSS: Yumru şəkillər üçün -->
+<style>
+    .avatar-rounded img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border: 3px solid #fff;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+        .avatar-rounded img:hover {
+            transform: scale(1.15);
+        }
+
+    .table-data-feature .item {
+        margin: 0 4px;
+    }
+</style>
+
+@section Scripts {
+    <script>
+        // Select all checkboxes
+        document.getElementById('selectAll')?.addEventListener('click', function () {
+            document.querySelectorAll('tbody input[type="checkbox"]').forEach(cb => cb.checked = this.checked);
+        });
+
+        // Tooltip aktivləşdirmə
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+                function loadEditModal(id) {
+            fetch(`/Admin/Home/EditTechnician?id=${id}`)
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('editId').value = data.id;
+                        document.getElementById('editName').value = data.name;
+                        document.getElementById('editProfession').value = data.profession;
+                        document.getElementById('editDescription').value = data.description || '';
+                        document.getElementById('editCurrentImage').src = data.currentImage || '/images/no-image.jpg';
+
+                        // Modal aç
+                        new bootstrap.Modal(document.getElementById('editTechnicianModal')).show();
+                    } else {
+                        alert("Technician not found!");
+                    }
+                })
+                .catch(err => {
+                    console.error(err);
+                    alert("Error loading data.");
+                });
+        }
+            function loadTechnicianDetail(id) {
+            fetch(`/Admin/Home/GetTechnicianDetail?id=${id}`)
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('detailImg').src = data.imgPath;
+                        document.getElementById('detailName').textContent = data.name;
+                        document.getElementById('detailProfession').textContent = data.profession;
+                        document.getElementById('detailDescription').textContent = data.description;
+                     
+                        new bootstrap.Modal(document.getElementById('technicianDetailModal')).show();
+                    } else {
+                        alert(data.message);
+                    }
+                });
+        }
+    </script>
+}

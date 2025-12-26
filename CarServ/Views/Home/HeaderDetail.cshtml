@@ -1,0 +1,82 @@
+﻿@using App.ENTITIES.Concrete
+@model HeaderBackground
+@{
+    ViewData["Title"] = Model.Name;
+    Layout = "~/Views/Shared/_HomeLayout.cshtml";
+    var related = ViewBag.RelatedHeaders as List<HeaderBackground> ?? new List<HeaderBackground>();
+}
+
+<!-- Page Header Start -->
+<div class="container-fluid page-header mb-5 p-0" style="background-image: url('@Model.Background'); background-size: cover; background-position: center;">
+    <div class="container-fluid page-header-inner py-5" style="background: rgba(0,0,0,0.6);">
+        <div class="container text-center">
+            <h1 class="display-3 text-white mb-3 animated slideInDown">@Model.Name</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center text-uppercase">
+                    <li class="breadcrumb-item"><a asp-action="Index">Home</a></li>
+                    <li class="breadcrumb-item text-white active">@Model.Name</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+</div>
+<!-- Page Header End -->
+<!-- Header Detail Content -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="text-primary text-uppercase mb-3">//  Services //</h6>
+                <h1 class="mb-4">@Model.Name</h1>
+                <p class="mb-4 fs-5">
+                  @Model.Description
+                </p>
+        
+
+        
+
+                <a asp-action="Booking" class="btn btn-primary py-3 px-5 me-3">
+                    Now Booking <i class="fa fa-arrow-right ms-3"></i>
+                </a>
+                <a asp-action="Contact" class="btn btn-outline-primary py-3 px-5">
+                   Contact
+                </a>
+            </div>
+
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                @if (!string.IsNullOrEmpty(Model.ImgPath))
+                {
+                    <img src="@Model.ImgPath" class="img-fluid rounded shadow" alt="@Model.Name" style="max-height: 500px; object-fit: cover;">
+                }
+                else
+                {
+                    <img src="~/img/carousel-1.png" class="img-fluid rounded shadow" alt="Xidmət">
+                }
+            </div>
+        </div>
+
+        <!-- Əlaqəli Digər Kampaniyalar -->
+        @if (related.Any())
+        {
+            <div class="mt-5 pt-5 border-top">
+                <h2 class="text-center mb-5">Others Services</h2>
+                <div class="row g-4">
+                    @foreach (var item in related)
+                    {
+                        <div class="col-md-4">
+                            <a asp-action="HeaderDetail" asp-route-id="@item.Id" class="text-decoration-none">
+                                <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                                    <img src="@item.Background" class="card-img-top" alt="@item.Name" style="height: 200px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title text-primary">@item.Name</h5>
+                                        <p class="text-muted small">Read More →</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+</div>

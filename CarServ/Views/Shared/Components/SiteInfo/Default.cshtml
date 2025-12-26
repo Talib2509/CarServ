@@ -1,0 +1,101 @@
+﻿@using App.ENTITIES.Concrete
+@model AboutSection
+
+@{
+    // Ünvanı Google Maps üçün URL-ə çevirmək üçün (boşluqları + ilə əvəz edirik)
+    string MapUrl(AboutSection section)
+    {
+        if (string.IsNullOrEmpty(section?.Address)) return "#";
+        return "https://www.google.com/maps/search/?api=1&query=" + Uri.EscapeDataString(section.Address);
+    }
+
+    string PhoneUrl(string phone)
+    {
+        if (string.IsNullOrEmpty(phone)) return "#";
+        // +012 345 6789 → tel:+0123456789 formatına çeviririk
+        return "tel:" + phone.Replace(" ", "").Replace("+", "");
+    }
+}
+
+@if (Model != null)
+{
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-light p-0">
+        <div class="row gx-0 d-none d-lg-flex">
+            <div class="col-lg-7 px-5 text-start">
+                <!-- Ünvan - Google Maps-ə yönləndirir -->
+                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+                    <a href="@MapUrl(Model)" target="_blank" class="text-decoration-none text-dark">
+                        <small class="fa fa-map-marker-alt text-primary me-2"></small>
+                        <small>@Model.Address</small>
+                    </a>
+                </div>
+
+                <!-- Saat - sadəcə məlumat (istəsən link əlavə edə bilərsən) -->
+                <div class="h-100 d-inline-flex align-items-center py-3">
+                    <small class="far fa-clock text-primary me-2"></small>
+                    <small>@Model.WeekdaysHours</small>
+                </div>
+            </div>
+
+            <div class="col-lg-5 px-5 text-end">
+                <!-- Telefon - birbaşa zəng etmək üçün -->
+                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+                    <a href="@PhoneUrl(Model.Phone)" class="text-decoration-none text-dark">
+                        <small class="fa fa-phone-alt text-primary me-2"></small>
+                        <small>@Model.Phone</small>
+                    </a>
+                </div>
+
+                <!-- Sosial şəbəkələr -->
+                <div class="h-100 d-inline-flex align-items-center">
+                    @if (!string.IsNullOrEmpty(Model.FacebookUrl))
+                    {
+                        <a class="btn btn-sm-square bg-white text-primary me-1" href="@Model.FacebookUrl" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    }
+                    @if (!string.IsNullOrEmpty(Model.TwitterUrl))
+                    {
+                        <a class="btn btn-sm-square bg-white text-primary me-1" href="@Model.TwitterUrl" target="_blank"><i class="fab fa-twitter"></i></a>
+                    }
+                    @if (!string.IsNullOrEmpty(Model.LinkedInUrl))
+                    {
+                        <a class="btn btn-sm-square bg-white text-primary me-1" href="@Model.LinkedInUrl" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    }
+                    @if (!string.IsNullOrEmpty(Model.InstagramUrl))
+                    {
+                        <a class="btn btn-sm-square bg-white text-primary me-0" href="@Model.InstagramUrl" target="_blank"><i class="fab fa-instagram"></i></a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+}
+else
+{
+    <!-- Default statik topbar -->
+    <div class="container-fluid bg-light p-0">
+        <div class="row gx-0 d-none d-lg-flex">
+            <div class="col-lg-7 px-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+                    <a href="https://www.google.com/maps/search/?api=1&query=123+Street,+New+York,+USA" target="_blank" class="text-decoration-none text-dark">
+                        <small class="fa fa-map-marker-alt text-primary me-2"></small>
+                        <small>123 Street, New York, USA</small>
+                    </a>
+                </div>
+                <div class="h-100 d-inline-flex align-items-center py-3">
+                    <small class="far fa-clock text-primary me-2"></small>
+                    <small>Mon - Fri: 09.00 AM - 09.00 PM</small>
+                </div>
+            </div>
+            <div class="col-lg-5 px-5 text-end">
+                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+                    <a href="tel:+0123456789" class="text-decoration-none text-dark">
+                        <small class="fa fa-phone-alt text-primary me-2"></small>
+                        <small>+012 345 6789</small>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+}

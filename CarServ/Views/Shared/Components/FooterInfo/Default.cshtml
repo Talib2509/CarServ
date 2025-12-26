@@ -1,0 +1,126 @@
+﻿@using App.ENTITIES.Concrete
+@model AboutSection
+
+@{
+    // Helper funksiyalar
+    string MapUrl(string address) =>
+        string.IsNullOrEmpty(address)
+            ? "#"
+            : "https://www.google.com/maps/search/?api=1&query=" + Uri.EscapeDataString(address);
+
+    string PhoneUrl(string phone) =>
+        string.IsNullOrEmpty(phone)
+            ? "#"
+            : "tel:" + phone.Replace(" ", "").Replace("+", "").Replace("-", "");
+
+    string EmailUrl(string email) =>
+        string.IsNullOrEmpty(email)
+            ? "mailto:info@example.com"
+            : "mailto:" + email;
+}
+
+@if (Model != null)
+{
+    <!-- Address Sütunu -->
+    <div class="col-lg-3 col-md-6">
+        <h4 class="text-light mb-4">Address</h4>
+
+        <!-- Ünvan - Google Maps-ə yönləndirir -->
+        <p class="mb-2">
+            <a href="@MapUrl(Model.Address)" target="_blank" class="text-light text-decoration-none">
+                <i class="fa fa-map-marker-alt me-3"></i>@Model.Address
+            </a>
+        </p>
+
+        <!-- Telefon - zəng etmək üçün -->
+        <p class="mb-2">
+            <a href="@PhoneUrl(Model.Phone)" class="text-light text-decoration-none">
+                <i class="fa fa-phone-alt me-3"></i>@Model.Phone
+            </a>
+        </p>
+
+        <!-- Email - poçt göndərmək üçün (admin panelə Email əlavə etmək istəsən buradan götürəcək) -->
+        <p class="mb-2">
+            <a href="@EmailUrl(Model.EmailUrl ?? "info@example.com")" class="text-light text-decoration-none">
+                <i class="fa fa-envelope me-3"></i>
+                @(string.IsNullOrEmpty(Model.EmailUrl) ? "info@example.com" : Model.EmailUrl)
+            </a>
+        </p>
+
+        <!-- Sosial Şəbəkələr -->
+        <div class="d-flex pt-2">
+            @if (!string.IsNullOrEmpty(Model.TwitterUrl))
+            {
+                <a class="btn btn-outline-light btn-social me-2" href="@Model.TwitterUrl" target="_blank" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            }
+            @if (!string.IsNullOrEmpty(Model.FacebookUrl))
+            {
+                <a class="btn btn-outline-light btn-social me-2" href="@Model.FacebookUrl" target="_blank" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+            }
+            <a class="btn btn-outline-light btn-social me-2" href="#" target="_blank" title="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+            @if (!string.IsNullOrEmpty(Model.LinkedInUrl))
+            {
+                <a class="btn btn-outline-light btn-social me-2" href="@Model.LinkedInUrl" target="_blank" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            }
+            @if (!string.IsNullOrEmpty(Model.InstagramUrl))
+            {
+                <a class="btn btn-outline-light btn-social me-0" href="@Model.InstagramUrl" target="_blank" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            }
+        </div>
+    </div>
+
+    <!-- Opening Hours Sütunu -->
+    <div class="col-lg-3 col-md-6">
+        <h4 class="text-light mb-4">Opening Hours</h4>
+        <h6 class="text-light">Monday - Friday:</h6>
+        <p class="mb-4">@Model.WeekdaysHours</p>
+        <h6 class="text-light">Saturday - Sunday:</h6>
+        <p class="mb-0">@Model.WeekendHours</p>
+    </div>
+}
+else
+{
+    <!-- Default statik versiya (sayt qırılmasın deyə) -->
+    <div class="col-lg-3 col-md-6">
+        <h4 class="text-light mb-4">Address</h4>
+        <p class="mb-2">
+            <a href="https://www.google.com/maps/search/?api=1&query=123+Street,+New+York,+USA" target="_blank" class="text-light text-decoration-none">
+                <i class="fa fa-map-marker-alt me-3"></i>123 Street, New York, USA
+            </a>
+        </p>
+        <p class="mb-2">
+            <a href="tel:+01234567890" class="text-light text-decoration-none">
+                <i class="fa fa-phone-alt me-3"></i>+012 345 67890
+            </a>
+        </p>
+        <p class="mb-2">
+            <a href="mailto:info@example.com" class="text-light text-decoration-none">
+                <i class="fa fa-envelope me-3"></i>info@example.com
+            </a>
+        </p>
+        <div class="d-flex pt-2">
+            <a class="btn btn-outline-light btn-social me-2" href=""><i class="fab fa-twitter"></i></a>
+            <a class="btn btn-outline-light btn-social me-2" href=""><i class="fab fa-facebook-f"></i></a>
+            <a class="btn btn-outline-light btn-social me-2" href=""><i class="fab fa-youtube"></i></a>
+            <a class="btn btn-outline-light btn-social me-0" href=""><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+        <h4 class="text-light mb-4">Opening Hours</h4>
+        <h6 class="text-light">Monday - Friday:</h6>
+        <p class="mb-4">09.00 AM - 09.00 PM</p>
+        <h6 class="text-light">Saturday - Sunday:</h6>
+        <p class="mb-0">09.00 AM - 12.00 PM</p>
+    </div>
+}

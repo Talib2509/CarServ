@@ -1,0 +1,340 @@
+﻿@{
+    ViewData["Title"] = "Header Backgrounds";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    var backgrounds = Model as List<App.ENTITIES.Concrete.HeaderBackground>;
+}
+
+<div class="row mb-4">
+    <div class="col-lg-12 d-flex justify-content-between align-items-center">
+        <h1 class="h3 text-gray-800">Header Background Management</h1>
+        <button type="button" class="btn btn-success btn-lg shadow-sm" data-bs-toggle="modal" data-bs-target="#addHeaderBgModal">
+            Add New Background
+        </button>
+    </div>
+</div>
+<!-- Toast Container (səhifənin yuxarısına qoy) -->
+<div aria-live="polite" aria-atomic="true" class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999;">
+    <div id="toastContainer"></div>
+</div>
+<div class="card shadow mb-4">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead class="text-primary">
+                    <tr>
+                        <th>Preview</th>
+                        <th>Background</th>
+                        <th>Name</th>
+                       
+                        <th width="150">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (backgrounds != null && backgrounds.Any())
+                    {
+                        foreach (var bg in backgrounds)
+                        {
+                            <tr>
+                                <td>
+                                    @if (!string.IsNullOrEmpty(bg.ImgPath))
+                                    {
+                                        <img src="@bg.ImgPath" alt="@bg.Name" style="width:120px;height:70px;object-fit:cover;border-radius:8px;" />
+                                    }
+                                    else
+                                    {
+                                        <div class="bg-light text-muted border" style="width:120px;height:70px;display:flex;align-items:center;justify-content:center;font-size:12px;">
+                                            No Image
+                                        </div>
+                                    }
+                                </td>
+                                <td>
+                                    @if (!string.IsNullOrEmpty(bg.ImgPath))
+                                    {
+                                        <img src="@bg.Background" alt="@bg.Name" style="width:120px;height:70px;object-fit:cover;border-radius:8px;" />
+                                    }
+                                    else
+                                    {
+                                        <div class="bg-light text-muted border" style="width:120px;height:70px;display:flex;align-items:center;justify-content:center;font-size:12px;">
+                                            No Image
+                                        </div>
+                                    }
+                                </td>
+                                <td class="align-middle font-weight-bold">@bg.Name</td>
+                             
+                                <!-- Actions sütununa əlavə et (mövcud <td> daxilində) -->
+                                <td class="align-middle">
+                                    <div class="table-data-feature">
+                                        <button type="button" class="item text-info" onclick="loadHeaderBgDetail(@bg.Id)"
+                                                data-bs-toggle="tooltip" title="Bax">
+                                            <i class="zmdi zmdi-eye"></i>
+                                        </button>
+                                        <button type="button" class="item text-warning" onclick="loadEditHeaderBgModal(@bg.Id)"
+                                                data-bs-toggle="tooltip" title="Düzəliş et">
+                                            <i class="zmdi zmdi-edit"></i>
+                                        </button>
+                                        <form asp-action="DeleteHeaderBackground" asp-route-id="@bg.Id" method="post" style="display:inline;"
+                                              onsubmit="return confirm('Əminsiniz? @bg.Name silinsin?');">
+                                            <button type="submit" class="item text-danger" data-bs-toggle="tooltip" title="Sil">
+                                                <i class="zmdi zmdi-delete"></i>
+                                            </button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="3" class="text-center py-5 text-muted">No background images found.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Add Technician Modal -->
+<!-- Add Header Background Modal -->
+<div class="modal fade" id="addHeaderBgModal" tabindex="-1" aria-labelledby="addHeaderBgModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="CreateHeaderBackground" enctype="multipart/form-data" method="post">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="addHeaderBgModalLabel">
+                        Add New Header Background
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Name <span class="text-danger">*</span></label>
+                        <input type="text" name="Name" class="form-control" required placeholder="e.g. Summer Promotion" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Preview Image (Logo/Icon)</label>
+                        <input type="file" name="MainImage" class="form-control" accept="image/*" />
+                        <small class="text-muted">Recommended: 400x400px</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Background Image (Hero)</label>
+                        <input type="file" name="BackgroundImage" class="form-control" accept="image/*" />
+                        <small class="text-muted">Recommended: 1920x800px</small>
+                    </div>
+                    <div class="mt-3">
+                        <label class="form-label">Description <span class="text-danger">*</span></label>
+                        <textarea name="Description" class="form-control" rows="4" required placeholder="Diam dolor diam ipsum sit amet diam et eos erat ipsum..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-success">Save Background</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="row mb-4">
+    <div class="col-lg-12 d-flex justify-content-between align-items-center">
+  
+        <!-- Add New Technician Button -->
+        <button type="button" class="btn btn-success btn-lg shadow-sm" data-bs-toggle="modal" data-bs-target="#addHeaderBgModal">
+            <i class="zmdi zmdi-plus zmdi-hc-lg"></i> Add New HeaderBackground
+        </button>
+    </div>
+</div>
+<!-- Header Background Detail Modal -->
+<div class="modal fade" id="headerBgDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-info text-white">
+                <h5 class="modal-title">Header Background Detail</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+                <h4 id="detailBgName" class="mb-3"></h4>
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="text-muted">Əsas Şəkil</p>
+                        <img id="detailMainImage" src="/images/no-image.jpg" class="img-fluid rounded shadow mb-3" style="max-height:300px;" />
+                    </div>
+                    <div class="col-md-6">
+                        <p class="text-muted">Fon Şəkli</p>
+                        <img id="detailBgImage" src="/images/no-image.jpg" class="img-fluid rounded shadow mb-3" style="max-height:300px;" />
+                    </div>
+                </div>
+                <p id="detailBgDescription" class="text-muted px-5"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bağla</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Edit Header Background Modal -->
+<div class="modal fade" id="editHeaderBgModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="UpdateHeaderBackground" method="post" enctype="multipart/form-data" id="editHeaderBgForm">
+                @Html.AntiForgeryToken()
+
+                <input type="hidden" name="Id" id="editBgId" />
+
+                <div class="mb-3">
+                    <label>Name <span class="text-danger">*</span></label>
+                    <input type="text" name="Name" id="editBgName" class="form-control" required />
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <label>Əsas Şəkil (Logo/Icon)</label>
+                        <img id="editCurrentMainImage" src="/images/no-image.jpg" class="img-fluid rounded mb-2" style="max-height:200px;" />
+                        <input type="file" name="MainImage" class="form-control" accept="image/*" />
+                    </div>
+                    <div class="col-md-6">
+                        <label>Fon Şəkli (Hero)</label>
+                        <img id="editCurrentBgImage" src="/images/no-image.jpg" class="img-fluid rounded mb-2" style="max-height:200px;" />
+                        <input type="file" name="BackgroundImage" class="form-control" accept="image/*" />
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <label>Description</label>
+                    <textarea name="Description" id="editBgDescription" class="form-control" rows="4"></textarea>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-warning">Update</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!-- CSS: Yumru şəkillər üçün -->
+<style>
+    .avatar-rounded img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border: 3px solid #fff;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+        .avatar-rounded img:hover {
+            transform: scale(1.15);
+        }
+
+    .table-data-feature .item {
+        margin: 0 4px;
+    }
+</style>
+
+@section Scripts {
+    <script>
+        function loadHeaderBgDetail(id) {
+            fetch(`/Admin/Home/GetHeaderBackgroundDetail?id=${id}`)
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('detailBgName').textContent = data.name;
+                        document.getElementById('detailMainImage').src = data.mainImage;
+                        document.getElementById('detailBgImage').src = data.backgroundImage;
+                        document.getElementById('detailBgDescription').textContent = data.description;
+                        new bootstrap.Modal(document.getElementById('headerBgDetailModal')).show();
+                    } else {
+                        alert(data.message);
+                    }
+                });
+        }
+
+        function loadEditHeaderBgModal(id) {
+            fetch(`/Admin/Home/EditHeaderBackground?id=${id}`)
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('editBgId').value = data.id;
+                        document.getElementById('editBgName').value = data.name;
+                        document.getElementById('editBgDescription').value = data.description || '';
+                        document.getElementById('editCurrentMainImage').src = data.currentMainImage;
+                        document.getElementById('editCurrentBgImage').src = data.currentBackgroundImage;
+                        new bootstrap.Modal(document.getElementById('editHeaderBgModal')).show();
+                    } else {
+                        alert("Fon tapılmadı!");
+                    }
+                });
+        }
+    </script>
+    <script>
+        // Sadə toast funksiyası
+        function showToast(message, type = 'danger') {
+            const toastHtml = `
+                <div class="toast align-items-center text-white bg-${type} border-0 mb-2" role="alert">
+                    <div class="d-flex">
+                        <div class="toast-body">${message}</div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                    </div>
+                </div>`;
+            document.getElementById('toastContainer').insertAdjacentHTML('beforeend', toastHtml);
+            const toastEl = document.querySelector('#toastContainer .toast:last-child');
+            new bootstrap.Toast(toastEl, { delay: 6000 }).show();
+        }
+
+        // Şəkil ölçüsünü yoxla (yüngül versiya)
+        function validateImageSize(fileInput, expectedW, expectedH, fieldName) {
+            if (!fileInput.files[0]) return true; // Boş buraxılıbsa problem yoxdur
+
+            const file = fileInput.files[0];
+            const img = new Image();
+            img.onload = function() {
+                const w = this.width;
+                const h = this.height;
+                if (w < expectedW - 100 || w > expectedW + 100 || h < expectedH - 100 || h > expectedH + 100) {
+                    showToast(`${fieldName} üçün tövsiyə olunan ölçü təxminən <strong>${expectedW}x${expectedH}px</strong>-dir. <br>Seçdiyiniz şəkil: <strong>${w}x${h}px</strong>`, 'warning');
+                    fileInput.value = ''; // Şəkli təmizlə
+                }
+            };
+            img.src = URL.createObjectURL(file);
+            return true;
+        }
+
+        // Add Modal üçün
+        document.querySelector('#addHeaderBgModal form')?.addEventListener('submit', function(e) {
+            const mainImg = this.querySelector('[name="MainImage"]');
+            const bgImg = this.querySelector('[name="BackgroundImage"]');
+
+            validateImageSize(mainImg, 400, 400, 'Əsas Şəkil');
+            validateImageSize(bgImg, 1920, 800, 'Fon Şəkli');
+
+            // Bir az gecikmə ilə yoxlayırıq ki, toast çıxsın
+            setTimeout(() => {
+                if (mainImg.value || bgImg.value) {
+                    // Əgər ölçü uyğun deyilsə, şəkil silinib – istifadəçi yenidən seçməlidir
+                }
+            }, 500);
+        });
+
+        // Edit Modal üçün də eyni (yeni şəkil seçiləndə)
+        document.querySelector('#editHeaderBgModal form')?.addEventListener('submit', function(e) {
+            const mainImg = this.querySelector('[name="MainImage"]');
+            const bgImg = this.querySelector('[name="BackgroundImage"]');
+
+            validateImageSize(mainImg, 400, 400, 'Yeni Əsas Şəkil');
+            validateImageSize(bgImg, 1920, 800, 'Yeni Fon Şəkli');
+        });
+
+        // TempData mesajlarını toast kimi göstər (uğur/xəta)
+        @if (TempData["Success"] != null)
+        {
+                @:showToast('@TempData["Success"]', 'success');
+        }
+        @if (TempData["Error"] != null)
+        {
+                @:showToast('@TempData["Error"]', 'danger');
+        }
+    </script>
+}

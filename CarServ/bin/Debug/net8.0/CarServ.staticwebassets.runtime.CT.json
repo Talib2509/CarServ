@@ -1,0 +1,3430 @@
+{
+  "ContentRoots": [
+    "/app/obj/Debug/net8.0/scopedcss/bundle/",
+    "/app/wwwroot/"
+  ],
+  "Root": {
+    "Children": {
+      "CarServ.styles.css": {
+        "Children": null,
+        "Asset": {
+          "ContentRootIndex": 0,
+          "SubPath": "CarServ.styles.css"
+        },
+        "Patterns": null
+      },
+      "css": {
+        "Children": {
+          "bootstrap.min.css": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "css/bootstrap.min.css"
+            },
+            "Patterns": null
+          },
+          "style.css": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "css/style.css"
+            },
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      },
+      "img": {
+        "Children": {
+          "about.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/about.jpg"
+            },
+            "Patterns": null
+          },
+          "carousel-1.png": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/carousel-1.png"
+            },
+            "Patterns": null
+          },
+          "carousel-2.png": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/carousel-2.png"
+            },
+            "Patterns": null
+          },
+          "carousel-bg-1.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/carousel-bg-1.jpg"
+            },
+            "Patterns": null
+          },
+          "carousel-bg-2.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/carousel-bg-2.jpg"
+            },
+            "Patterns": null
+          },
+          "service-1.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/service-1.jpg"
+            },
+            "Patterns": null
+          },
+          "service-2.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/service-2.jpg"
+            },
+            "Patterns": null
+          },
+          "service-3.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/service-3.jpg"
+            },
+            "Patterns": null
+          },
+          "service-4.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/service-4.jpg"
+            },
+            "Patterns": null
+          },
+          "team-1.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/team-1.jpg"
+            },
+            "Patterns": null
+          },
+          "team-2.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/team-2.jpg"
+            },
+            "Patterns": null
+          },
+          "team-3.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/team-3.jpg"
+            },
+            "Patterns": null
+          },
+          "team-4.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/team-4.jpg"
+            },
+            "Patterns": null
+          },
+          "testimonial-1.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/testimonial-1.jpg"
+            },
+            "Patterns": null
+          },
+          "testimonial-2.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/testimonial-2.jpg"
+            },
+            "Patterns": null
+          },
+          "testimonial-3.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/testimonial-3.jpg"
+            },
+            "Patterns": null
+          },
+          "testimonial-4.jpg": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "img/testimonial-4.jpg"
+            },
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      },
+      "js": {
+        "Children": {
+          "main.js": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "js/main.js"
+            },
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      },
+      "scss": {
+        "Children": {
+          "bootstrap.scss": {
+            "Children": null,
+            "Asset": {
+              "ContentRootIndex": 1,
+              "SubPath": "scss/bootstrap.scss"
+            },
+            "Patterns": null
+          },
+          "bootstrap": {
+            "Children": {
+              "scss": {
+                "Children": {
+                  "_accordion.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_accordion.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_alert.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_alert.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_badge.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_badge.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_breadcrumb.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_breadcrumb.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_button-group.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_button-group.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_buttons.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_buttons.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_card.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_card.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_carousel.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_carousel.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_close.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_close.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_containers.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_containers.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_dropdown.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_dropdown.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_forms.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_forms.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_functions.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_functions.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_grid.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_grid.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_helpers.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_helpers.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_images.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_images.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_list-group.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_list-group.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_mixins.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_mixins.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_modal.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_modal.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_nav.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_nav.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_navbar.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_navbar.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_offcanvas.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_offcanvas.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_pagination.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_pagination.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_popover.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_popover.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_progress.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_progress.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_reboot.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_reboot.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_root.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_root.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_spinners.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_spinners.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_tables.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_tables.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_toasts.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_toasts.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_tooltip.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_tooltip.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_transitions.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_transitions.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_type.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_type.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_utilities.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_utilities.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "_variables.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/_variables.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "bootstrap.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/bootstrap.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "bootstrap-grid.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/bootstrap-grid.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "bootstrap-reboot.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/bootstrap-reboot.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "bootstrap-utilities.scss": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "scss/bootstrap/scss/bootstrap-utilities.scss"
+                    },
+                    "Patterns": null
+                  },
+                  "forms": {
+                    "Children": {
+                      "_floating-labels.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_floating-labels.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_form-check.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_form-check.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_form-control.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_form-control.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_form-range.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_form-range.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_form-select.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_form-select.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_form-text.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_form-text.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_input-group.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_input-group.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_labels.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_labels.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_validation.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/forms/_validation.scss"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "helpers": {
+                    "Children": {
+                      "_clearfix.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/helpers/_clearfix.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_colored-links.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/helpers/_colored-links.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_position.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/helpers/_position.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_ratio.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/helpers/_ratio.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_stretched-link.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/helpers/_stretched-link.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_text-truncation.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/helpers/_text-truncation.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_visually-hidden.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/helpers/_visually-hidden.scss"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "mixins": {
+                    "Children": {
+                      "_alert.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_alert.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_border-radius.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_border-radius.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_box-shadow.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_box-shadow.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_breakpoints.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_breakpoints.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_buttons.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_buttons.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_caret.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_caret.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_clearfix.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_clearfix.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_color-scheme.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_color-scheme.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_container.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_container.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_deprecate.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_deprecate.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_forms.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_forms.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_gradients.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_gradients.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_grid.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_grid.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_image.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_image.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_list-group.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_list-group.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_lists.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_lists.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_pagination.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_pagination.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_reset-text.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_reset-text.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_resize.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_resize.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_table-variants.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_table-variants.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_text-truncate.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_text-truncate.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_transition.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_transition.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_utilities.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_utilities.scss"
+                        },
+                        "Patterns": null
+                      },
+                      "_visually-hidden.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/mixins/_visually-hidden.scss"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "utilities": {
+                    "Children": {
+                      "_api.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/utilities/_api.scss"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "vendor": {
+                    "Children": {
+                      "_rfs.scss": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "scss/bootstrap/scss/vendor/_rfs.scss"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      },
+      "admin": {
+        "Children": {
+          "css": {
+            "Children": {
+              "aos.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/css/aos.css"
+                },
+                "Patterns": null
+              },
+              "bootstrap-datetimepicker.min.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/css/bootstrap-datetimepicker.min.css"
+                },
+                "Patterns": null
+              },
+              "font-face.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/css/font-face.css"
+                },
+                "Patterns": null
+              },
+              "swiper-bundle.min.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/css/swiper-bundle.min.css"
+                },
+                "Patterns": null
+              },
+              "swiper-bundle-11.2.10.min.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/css/swiper-bundle-11.2.10.min.css"
+                },
+                "Patterns": null
+              },
+              "theme.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/css/theme.css"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "images": {
+            "Children": {
+              "bg-title-01.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/images/bg-title-01.jpg"
+                },
+                "Patterns": null
+              },
+              "bg-title-02.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/images/bg-title-02.jpg"
+                },
+                "Patterns": null
+              },
+              "icon": {
+                "Children": {
+                  "avatar-01.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/avatar-01.jpg"
+                    },
+                    "Patterns": null
+                  },
+                  "avatar-02.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/avatar-02.jpg"
+                    },
+                    "Patterns": null
+                  },
+                  "avatar-03.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/avatar-03.jpg"
+                    },
+                    "Patterns": null
+                  },
+                  "avatar-04.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/avatar-04.jpg"
+                    },
+                    "Patterns": null
+                  },
+                  "avatar-05.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/avatar-05.jpg"
+                    },
+                    "Patterns": null
+                  },
+                  "avatar-06.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/avatar-06.jpg"
+                    },
+                    "Patterns": null
+                  },
+                  "avatar-big-01.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/avatar-big-01.jpg"
+                    },
+                    "Patterns": null
+                  },
+                  "defult.png": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/defult.png"
+                    },
+                    "Patterns": null
+                  },
+                  "logo.png": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/logo.png"
+                    },
+                    "Patterns": null
+                  },
+                  "Untitled-1.jpg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/images/icon/Untitled-1.jpg"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "js": {
+            "Children": {
+              "aos.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/aos.js"
+                },
+                "Patterns": null
+              },
+              "bootstrap5-init.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/bootstrap5-init.js"
+                },
+                "Patterns": null
+              },
+              "bootstrap-datetimepicker.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/bootstrap-datetimepicker.js"
+                },
+                "Patterns": null
+              },
+              "main.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/main.js"
+                },
+                "Patterns": null
+              },
+              "main-vanilla.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/main-vanilla.js"
+                },
+                "Patterns": null
+              },
+              "modern-plugins.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/modern-plugins.js"
+                },
+                "Patterns": null
+              },
+              "moment.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/moment.js"
+                },
+                "Patterns": null
+              },
+              "swiper-bundle.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/swiper-bundle.min.js"
+                },
+                "Patterns": null
+              },
+              "swiper-bundle-11.2.10.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/swiper-bundle-11.2.10.min.js"
+                },
+                "Patterns": null
+              },
+              "vanilla-utils.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/js/vanilla-utils.js"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "media": {
+            "Children": {
+              "9606031aabebde32fa96edeff071a132.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/media/9606031aabebde32fa96edeff071a132.jpg"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "screenshots": {
+            "Children": {
+              "cooladmin-bootstrap-dashboard-1.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/screenshots/cooladmin-bootstrap-dashboard-1.png"
+                },
+                "Patterns": null
+              },
+              "cooladmin-bootstrap-dashboard-2.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/screenshots/cooladmin-bootstrap-dashboard-2.png"
+                },
+                "Patterns": null
+              },
+              "cooladmin-bootstrap-dashboard-3.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/screenshots/cooladmin-bootstrap-dashboard-3.png"
+                },
+                "Patterns": null
+              },
+              "cooladmin-bootstrap-dashboard-4.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/screenshots/cooladmin-bootstrap-dashboard-4.png"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "vendor": {
+            "Children": {
+              "bootstrap-5.3.7.bundle.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/vendor/bootstrap-5.3.7.bundle.min.js"
+                },
+                "Patterns": null
+              },
+              "bootstrap-5.3.7.min.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/vendor/bootstrap-5.3.7.min.css"
+                },
+                "Patterns": null
+              },
+              "bootstrap-5.3.8.bundle.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/vendor/bootstrap-5.3.8.bundle.min.js"
+                },
+                "Patterns": null
+              },
+              "bootstrap-5.3.8.min.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "admin/vendor/bootstrap-5.3.8.min.css"
+                },
+                "Patterns": null
+              },
+              "chartjs": {
+                "Children": {
+                  "Chart.bundle.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/chartjs/Chart.bundle.min.js"
+                    },
+                    "Patterns": null
+                  },
+                  "chart.js-4.5.0.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/chartjs/chart.js-4.5.0.min.js"
+                    },
+                    "Patterns": null
+                  },
+                  "chart.umd.js-4.5.0.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/chartjs/chart.umd.js-4.5.0.min.js"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              },
+              "css-hamburgers": {
+                "Children": {
+                  "hamburgers.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/css-hamburgers/hamburgers.css"
+                    },
+                    "Patterns": null
+                  },
+                  "hamburgers.min.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/css-hamburgers/hamburgers.min.css"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              },
+              "perfect-scrollbar": {
+                "Children": {
+                  "perfect-scrollbar.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/perfect-scrollbar/perfect-scrollbar.css"
+                    },
+                    "Patterns": null
+                  },
+                  "perfect-scrollbar.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/perfect-scrollbar/perfect-scrollbar.js"
+                    },
+                    "Patterns": null
+                  },
+                  "perfect-scrollbar.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/perfect-scrollbar/perfect-scrollbar.min.js"
+                    },
+                    "Patterns": null
+                  },
+                  "perfect-scrollbar-1.5.6.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/perfect-scrollbar/perfect-scrollbar-1.5.6.css"
+                    },
+                    "Patterns": null
+                  },
+                  "perfect-scrollbar-1.5.6.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/vendor/perfect-scrollbar/perfect-scrollbar-1.5.6.min.js"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              },
+              "fontawesome-6.7.2": {
+                "Children": {
+                  "css": {
+                    "Children": {
+                      "all.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-6.7.2/css/all.min.css"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "webfonts": {
+                    "Children": {
+                      "fa-brands-400.ttf": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-6.7.2/webfonts/fa-brands-400.ttf"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-brands-400.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-6.7.2/webfonts/fa-brands-400.woff2"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-regular-400.ttf": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-6.7.2/webfonts/fa-regular-400.ttf"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-regular-400.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-6.7.2/webfonts/fa-regular-400.woff2"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-solid-900.ttf": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-6.7.2/webfonts/fa-solid-900.ttf"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-solid-900.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-6.7.2/webfonts/fa-solid-900.woff2"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              },
+              "fontawesome-7.0.1": {
+                "Children": {
+                  "css": {
+                    "Children": {
+                      "all.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-7.0.1/css/all.min.css"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "webfonts": {
+                    "Children": {
+                      "fa-brands-400.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-7.0.1/webfonts/fa-brands-400.woff2"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-regular-400.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-7.0.1/webfonts/fa-regular-400.woff2"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-solid-900.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-7.0.1/webfonts/fa-solid-900.woff2"
+                        },
+                        "Patterns": null
+                      },
+                      "fa-v4compatibility.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/fontawesome-7.0.1/webfonts/fa-v4compatibility.woff2"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              },
+              "mdi-font": {
+                "Children": {
+                  "css": {
+                    "Children": {
+                      "material-design-iconic-font.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/mdi-font/css/material-design-iconic-font.css"
+                        },
+                        "Patterns": null
+                      },
+                      "material-design-iconic-font.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/mdi-font/css/material-design-iconic-font.min.css"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "fonts": {
+                    "Children": {
+                      "Material-Design-Iconic-Font.eot": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/mdi-font/fonts/Material-Design-Iconic-Font.eot"
+                        },
+                        "Patterns": null
+                      },
+                      "Material-Design-Iconic-Font.svg": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/mdi-font/fonts/Material-Design-Iconic-Font.svg"
+                        },
+                        "Patterns": null
+                      },
+                      "Material-Design-Iconic-Font.ttf": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/mdi-font/fonts/Material-Design-Iconic-Font.ttf"
+                        },
+                        "Patterns": null
+                      },
+                      "Material-Design-Iconic-Font.woff": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/mdi-font/fonts/Material-Design-Iconic-Font.woff"
+                        },
+                        "Patterns": null
+                      },
+                      "Material-Design-Iconic-Font.woff2": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "admin/vendor/mdi-font/fonts/Material-Design-Iconic-Font.woff2"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "fonts": {
+            "Children": {
+              "poppins": {
+                "Children": {
+                  "poppins-v5-latin-100.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-100italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-100italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-200italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-200italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-300italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-300italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-500italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-500italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-600italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-600italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-700italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-700italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-800italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-800italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-900italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-900italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-italic.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-italic.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-italic.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-italic.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-italic.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-italic.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-italic.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-italic.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-italic.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-italic.woff2"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-regular.eot": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-regular.eot"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-regular.svg": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-regular.svg"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-regular.ttf": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-regular.ttf"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-regular.woff": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-regular.woff"
+                    },
+                    "Patterns": null
+                  },
+                  "poppins-v5-latin-regular.woff2": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "admin/fonts/poppins/poppins-v5-latin-regular.woff2"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      },
+      "images": {
+        "Children": {
+          "headerbackgrounds": {
+            "Children": {
+              "06c0e17a-9a93-4d54-93e3-911b7e0e13f4.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/headerbackgrounds/06c0e17a-9a93-4d54-93e3-911b7e0e13f4.png"
+                },
+                "Patterns": null
+              },
+              "2c0c08b8-4de9-4cc2-b65e-7519bcae0885.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/headerbackgrounds/2c0c08b8-4de9-4cc2-b65e-7519bcae0885.png"
+                },
+                "Patterns": null
+              },
+              "overlay_20795116-ae71-4179-a09b-5e30ba1e55a2.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/headerbackgrounds/overlay_20795116-ae71-4179-a09b-5e30ba1e55a2.png"
+                },
+                "Patterns": null
+              },
+              "overlay_30089796-6e75-4a46-9beb-b0597a0c3123.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/headerbackgrounds/overlay_30089796-6e75-4a46-9beb-b0597a0c3123.jpg"
+                },
+                "Patterns": null
+              },
+              "overlay_48a840a1-5c0d-42fd-996d-7c214510f4a6.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/headerbackgrounds/overlay_48a840a1-5c0d-42fd-996d-7c214510f4a6.jpg"
+                },
+                "Patterns": null
+              },
+              "overlay_4b1f323f-35ec-4c78-bd4c-5afb8338f8b2.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/headerbackgrounds/overlay_4b1f323f-35ec-4c78-bd4c-5afb8338f8b2.jpg"
+                },
+                "Patterns": null
+              },
+              "overlay_8486e379-ac53-409e-92eb-374ab8ee5ab8.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/headerbackgrounds/overlay_8486e379-ac53-409e-92eb-374ab8ee5ab8.jpg"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "services": {
+            "Children": {
+              "1478f4f7-6f74-4d26-805c-75e2daf6957f.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/1478f4f7-6f74-4d26-805c-75e2daf6957f.png"
+                },
+                "Patterns": null
+              },
+              "1b761202-a821-4b84-af59-2a281a3bd3fd.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/1b761202-a821-4b84-af59-2a281a3bd3fd.jpg"
+                },
+                "Patterns": null
+              },
+              "1f202eb7-c39f-4959-9ecc-249a1ebff3a9.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/1f202eb7-c39f-4959-9ecc-249a1ebff3a9.png"
+                },
+                "Patterns": null
+              },
+              "25e9b87f-f461-46d5-8a4f-bf2ad8611e69.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/25e9b87f-f461-46d5-8a4f-bf2ad8611e69.png"
+                },
+                "Patterns": null
+              },
+              "2a95eea8-b332-423f-a481-668d1426c222.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/2a95eea8-b332-423f-a481-668d1426c222.png"
+                },
+                "Patterns": null
+              },
+              "2e9f441c-1d11-4359-bc19-5849f6bb0d74.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/2e9f441c-1d11-4359-bc19-5849f6bb0d74.png"
+                },
+                "Patterns": null
+              },
+              "340f1507-ba4d-44bd-b591-086a46bd677a.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/340f1507-ba4d-44bd-b591-086a46bd677a.png"
+                },
+                "Patterns": null
+              },
+              "3b6a709a-aac2-4cc1-aca3-2cc6eb497400.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/3b6a709a-aac2-4cc1-aca3-2cc6eb497400.jpg"
+                },
+                "Patterns": null
+              },
+              "5093fde3-973a-42d6-b409-d52908ccbcdf.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/5093fde3-973a-42d6-b409-d52908ccbcdf.jpg"
+                },
+                "Patterns": null
+              },
+              "520149e0-49a6-4e26-8944-3dfb197d0478.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/520149e0-49a6-4e26-8944-3dfb197d0478.png"
+                },
+                "Patterns": null
+              },
+              "5dff48e3-2cac-4ab2-9699-f51c32888b9c.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/5dff48e3-2cac-4ab2-9699-f51c32888b9c.png"
+                },
+                "Patterns": null
+              },
+              "5eaa1b07-0dff-44a7-8a9b-a4e7d9f92135.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/5eaa1b07-0dff-44a7-8a9b-a4e7d9f92135.jpg"
+                },
+                "Patterns": null
+              },
+              "730e9a9b-022b-47be-95cb-91d4329132df.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/730e9a9b-022b-47be-95cb-91d4329132df.png"
+                },
+                "Patterns": null
+              },
+              "822dc84c-8de2-404b-8561-acc354a54f8f.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/822dc84c-8de2-404b-8561-acc354a54f8f.png"
+                },
+                "Patterns": null
+              },
+              "8764ae3c-2499-437e-a4ed-81de8b5ed935.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/8764ae3c-2499-437e-a4ed-81de8b5ed935.jpg"
+                },
+                "Patterns": null
+              },
+              "8ce17b69-e8bd-46e2-82f4-f8ebb03d4581.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/8ce17b69-e8bd-46e2-82f4-f8ebb03d4581.jpg"
+                },
+                "Patterns": null
+              },
+              "b75a38af-53e0-4680-9f0e-5eb098caf5b4.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/b75a38af-53e0-4680-9f0e-5eb098caf5b4.jpg"
+                },
+                "Patterns": null
+              },
+              "c7cf3627-a23d-4184-97df-7a9c5699e53a.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/c7cf3627-a23d-4184-97df-7a9c5699e53a.png"
+                },
+                "Patterns": null
+              },
+              "e9f482e4-5e1a-48ba-92cf-9c329a5d4649.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/e9f482e4-5e1a-48ba-92cf-9c329a5d4649.jpg"
+                },
+                "Patterns": null
+              },
+              "ee63fb5d-2e6a-4c3a-ba52-a0f568af5c2e.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/services/ee63fb5d-2e6a-4c3a-ba52-a0f568af5c2e.jpg"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "technicians": {
+            "Children": {
+              "192837a8-001a-4c17-8d93-8c2e500f59d3.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/technicians/192837a8-001a-4c17-8d93-8c2e500f59d3.png"
+                },
+                "Patterns": null
+              },
+              "3561997c-996e-4868-95ba-83810eaf7aed.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/technicians/3561997c-996e-4868-95ba-83810eaf7aed.jpg"
+                },
+                "Patterns": null
+              },
+              "6e9ce36b-110b-4202-b397-fcf185974887.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/technicians/6e9ce36b-110b-4202-b397-fcf185974887.png"
+                },
+                "Patterns": null
+              },
+              "954e5c96-2fa4-43ea-a325-ec5db014b2df.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/technicians/954e5c96-2fa4-43ea-a325-ec5db014b2df.png"
+                },
+                "Patterns": null
+              },
+              "9e5a1e60-80be-48c6-b7f2-f998153689c6.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/technicians/9e5a1e60-80be-48c6-b7f2-f998153689c6.png"
+                },
+                "Patterns": null
+              },
+              "a569d958-8aba-4a45-916d-e4ee20792375.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/technicians/a569d958-8aba-4a45-916d-e4ee20792375.png"
+                },
+                "Patterns": null
+              },
+              "c84740cd-aa46-4ef2-8d48-72430d51c77f.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/technicians/c84740cd-aa46-4ef2-8d48-72430d51c77f.jpg"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "testimonials": {
+            "Children": {
+              "23151d1d-0d58-4c48-8ec2-a504c524a4c1.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/testimonials/23151d1d-0d58-4c48-8ec2-a504c524a4c1.jpg"
+                },
+                "Patterns": null
+              },
+              "2451e718-c1e7-4693-ad12-3a9766af9e94.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/testimonials/2451e718-c1e7-4693-ad12-3a9766af9e94.jpg"
+                },
+                "Patterns": null
+              },
+              "257ddcb5-56d3-4f8a-8737-95a189e72c2e.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/testimonials/257ddcb5-56d3-4f8a-8737-95a189e72c2e.jpg"
+                },
+                "Patterns": null
+              },
+              "2cccd6ee-75cf-4108-85a0-b3f61e16c455.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/testimonials/2cccd6ee-75cf-4108-85a0-b3f61e16c455.jpg"
+                },
+                "Patterns": null
+              },
+              "9b051877-0cba-44d9-8340-5974d73aec8c.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/testimonials/9b051877-0cba-44d9-8340-5974d73aec8c.jpg"
+                },
+                "Patterns": null
+              },
+              "bcae6571-9026-4af2-8ea4-1b4dc5f4fe29.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/testimonials/bcae6571-9026-4af2-8ea4-1b4dc5f4fe29.jpg"
+                },
+                "Patterns": null
+              },
+              "ddc2b6d8-b062-4eba-bd6a-f5c9885647ac.jpg": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "images/testimonials/ddc2b6d8-b062-4eba-bd6a-f5c9885647ac.jpg"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      },
+      "lib": {
+        "Children": {
+          "animate": {
+            "Children": {
+              "animate.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/animate/animate.css"
+                },
+                "Patterns": null
+              },
+              "animate.min.css": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/animate/animate.min.css"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "bootstrap": {
+            "Children": {
+              "LICENSE": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/bootstrap/LICENSE"
+                },
+                "Patterns": null
+              },
+              "dist": {
+                "Children": {
+                  "css": {
+                    "Children": {
+                      "bootstrap.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.min.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.rtl.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.rtl.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.rtl.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.rtl.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.rtl.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.rtl.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.rtl.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.rtl.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-grid.rtl.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.rtl.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.rtl.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.rtl.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-reboot.rtl.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.rtl.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.rtl.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.rtl.min.css": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap-utilities.rtl.min.css.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  },
+                  "js": {
+                    "Children": {
+                      "bootstrap.bundle.js": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.bundle.js"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.bundle.js.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.bundle.min.js": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.bundle.min.js.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.esm.js": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.esm.js"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.esm.js.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.esm.js.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.esm.min.js": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.esm.min.js"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.esm.min.js.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.js": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.js"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.js.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.js.map"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.min.js": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.min.js"
+                        },
+                        "Patterns": null
+                      },
+                      "bootstrap.min.js.map": {
+                        "Children": null,
+                        "Asset": {
+                          "ContentRootIndex": 1,
+                          "SubPath": "lib/bootstrap/dist/js/bootstrap.min.js.map"
+                        },
+                        "Patterns": null
+                      }
+                    },
+                    "Asset": null,
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "counterup": {
+            "Children": {
+              "counterup.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/counterup/counterup.min.js"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "easing": {
+            "Children": {
+              "easing.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/easing/easing.js"
+                },
+                "Patterns": null
+              },
+              "easing.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/easing/easing.min.js"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "jquery": {
+            "Children": {
+              "LICENSE.txt": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/jquery/LICENSE.txt"
+                },
+                "Patterns": null
+              },
+              "dist": {
+                "Children": {
+                  "jquery.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/jquery/dist/jquery.js"
+                    },
+                    "Patterns": null
+                  },
+                  "jquery.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/jquery/dist/jquery.min.js"
+                    },
+                    "Patterns": null
+                  },
+                  "jquery.min.map": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/jquery/dist/jquery.min.map"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "jquery-validation": {
+            "Children": {
+              "LICENSE.md": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/jquery-validation/LICENSE.md"
+                },
+                "Patterns": null
+              },
+              "dist": {
+                "Children": {
+                  "additional-methods.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/jquery-validation/dist/additional-methods.js"
+                    },
+                    "Patterns": null
+                  },
+                  "additional-methods.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/jquery-validation/dist/additional-methods.min.js"
+                    },
+                    "Patterns": null
+                  },
+                  "jquery.validate.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/jquery-validation/dist/jquery.validate.js"
+                    },
+                    "Patterns": null
+                  },
+                  "jquery.validate.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/jquery-validation/dist/jquery.validate.min.js"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "jquery-validation-unobtrusive": {
+            "Children": {
+              "jquery.validate.unobtrusive.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+                },
+                "Patterns": null
+              },
+              "jquery.validate.unobtrusive.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+                },
+                "Patterns": null
+              },
+              "LICENSE.txt": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/jquery-validation-unobtrusive/LICENSE.txt"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "owlcarousel": {
+            "Children": {
+              "LICENSE": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/owlcarousel/LICENSE"
+                },
+                "Patterns": null
+              },
+              "owl.carousel.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/owlcarousel/owl.carousel.js"
+                },
+                "Patterns": null
+              },
+              "owl.carousel.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/owlcarousel/owl.carousel.min.js"
+                },
+                "Patterns": null
+              },
+              "assets": {
+                "Children": {
+                  "ajax-loader.gif": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/ajax-loader.gif"
+                    },
+                    "Patterns": null
+                  },
+                  "owl.carousel.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/owl.carousel.css"
+                    },
+                    "Patterns": null
+                  },
+                  "owl.carousel.min.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/owl.carousel.min.css"
+                    },
+                    "Patterns": null
+                  },
+                  "owl.theme.default.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/owl.theme.default.css"
+                    },
+                    "Patterns": null
+                  },
+                  "owl.theme.default.min.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/owl.theme.default.min.css"
+                    },
+                    "Patterns": null
+                  },
+                  "owl.theme.green.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/owl.theme.green.css"
+                    },
+                    "Patterns": null
+                  },
+                  "owl.theme.green.min.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/owl.theme.green.min.css"
+                    },
+                    "Patterns": null
+                  },
+                  "owl.video.play.png": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/owlcarousel/assets/owl.video.play.png"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "waypoints": {
+            "Children": {
+              "links.php": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/waypoints/links.php"
+                },
+                "Patterns": null
+              },
+              "waypoints.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/waypoints/waypoints.min.js"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "wow": {
+            "Children": {
+              "wow.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/wow/wow.js"
+                },
+                "Patterns": null
+              },
+              "wow.min.js": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 1,
+                  "SubPath": "lib/wow/wow.min.js"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          },
+          "tempusdominus": {
+            "Children": {
+              "css": {
+                "Children": {
+                  "tempusdominus-bootstrap-4.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/tempusdominus/css/tempusdominus-bootstrap-4.css"
+                    },
+                    "Patterns": null
+                  },
+                  "tempusdominus-bootstrap-4.min.css": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              },
+              "js": {
+                "Children": {
+                  "moment.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/tempusdominus/js/moment.min.js"
+                    },
+                    "Patterns": null
+                  },
+                  "moment-timezone.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/tempusdominus/js/moment-timezone.min.js"
+                    },
+                    "Patterns": null
+                  },
+                  "tempusdominus-bootstrap-4.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/tempusdominus/js/tempusdominus-bootstrap-4.js"
+                    },
+                    "Patterns": null
+                  },
+                  "tempusdominus-bootstrap-4.min.js": {
+                    "Children": null,
+                    "Asset": {
+                      "ContentRootIndex": 1,
+                      "SubPath": "lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"
+                    },
+                    "Patterns": null
+                  }
+                },
+                "Asset": null,
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      }
+    },
+    "Asset": null,
+    "Patterns": [
+      {
+        "ContentRootIndex": 1,
+        "Pattern": "**",
+        "Depth": 0
+      }
+    ]
+  }
+}

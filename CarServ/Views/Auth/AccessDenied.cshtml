@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Giriş Qadağandır";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml"; 
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <div class="alert alert-danger p-5">
+                <h1 class="display-4 text-danger">
+                    <i class="fas fa-ban"></i> Giriş Qadağandır
+                </h1>
+                <hr />
+                <p class="lead">
+                    Bu səhifəyə giriş üçün <strong>Admin</strong> hüquqlarınız yoxdur.
+                </p>
+                <p>
+                    Əgər admin hesabınız varsa, lütfən <a href="/Auth/AdminLogin" class="btn btn-primary">Admin Girişi</a> edin.
+                </p>
+                <p>
+                    Və ya <a href="/Home/Index" class="btn btn-outline-secondary">Ana səhifəyə qayıt</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

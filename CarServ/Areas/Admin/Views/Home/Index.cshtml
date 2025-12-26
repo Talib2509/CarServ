@@ -1,0 +1,134 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    int technicianCount = ViewBag.TechnicianCount ?? 0;
+    int serviceCount = ViewBag.ServiceCount ?? 0;
+    int bookingCount = ViewBag.BookingCount ?? 0;
+    int exprinceYears = ViewBag.ExperienceYears ?? 0;
+}
+@model List<CarServ.Models.UserWithRolesViewModel>
+<section class="au-breadcrumb m-t-75">
+    <div class="section__content section__content--p30">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="au-breadcrumb-content">
+                        <div class="au-breadcrumb-left">
+                            <span class="au-breadcrumb-span">You are here:</span>
+                            <ul class="list-unstyled list-inline au-breadcrumb__list">
+                                <li class="list-inline-item active">
+                                    <a asp-area=""
+                                       asp-controller="Auth"
+                                       asp-action="LogoutAndReturnHome"
+                                       class="btn btn-sm btn-outline-warning">
+                                        Ana Səhifəyə Qayıt
+                                    </a>
+                                </li>
+                                <li class="list-inline-item seprate">
+                                    <span>/</span>
+                                </li>
+                                <li class="list-inline-item">Dashboard</li>
+                            </ul>
+                        </div>
+                     
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- STATISTIC -->
+<section class="statistic">
+    <div class="section__content section__content--p30">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="statistic__item">
+                        <h2 class="number">@technicianCount</h2>
+                        <span class="desc">Ustalar</span>
+                        <div class="icon"><i class="zmdi zmdi-account-box"></i></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="statistic__item">
+                        <h2 class="number">@serviceCount</h2>
+                        <span class="desc">Xidmətlər</span>
+                        <div class="icon"><i class="zmdi zmdi-wrench"></i></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="statistic__item">
+                        <h2 class="number">@bookingCount</h2>
+                        <span class="desc">Sifarişlər</span>
+                        <div class="icon"><i class="zmdi zmdi-calendar-check"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- USERS TABLE -->
+<div class="row">
+    <div class="col-md-12">
+        <h3 class="title-5 m-b-35">İstifadəçilər</h3>
+        <div class="table-responsive table-responsive-data2">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Ad</th>
+                        <th>Soyad</th>
+                        <th>Email</th>
+                        <th>Telefon</th>
+                       @*  <th>Rollar</th> *@
+                       @*  <th>Action</th> *@
+                    </tr>
+                </thead>
+
+
+                <!-- ... yuxarıdakı hissələr eyni qalır ... -->
+
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.User.FirstName</td>
+                            <td>@item.User.LastName</td>
+                            <td>@item.User.Email</td>
+                            <td>@item.User.PhoneNumber</td>
+                           @*  <td>
+                                @if (item.Roles.Contains("Admin"))
+                                {
+                                    <span class="role admin">Admin</span>
+                                }
+                                else
+                                {
+                                    <span class="role user">User</span>
+                                }
+                            </td> *@
+                         @*    <td>
+                                <div class="table-data-feature">
+                                    @if (!item.Roles.Any(r => r.ToLower() == "admin") || User.IsInRole("admin")) // admin özünü silməsin deyə (istəyə görə)
+                                    {
+                                        <form asp-action="DeleteUser" asp-route-id="@item.User.Id" method="post" style="display:inline;"
+                                              onclick="return confirm('Bu istifadəçini silmək istədiyinizə əminsiniz?');">
+                                            @Html.AntiForgeryToken()
+                                            <button type="submit" class="item" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete">
+                                                <i class="zmdi zmdi-delete"></i>
+                                            </button>
+                                        </form>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">—</span>
+                                    }
+                                </div>
+                            </td> *@
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+</div>

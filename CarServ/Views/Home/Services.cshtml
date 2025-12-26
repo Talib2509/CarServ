@@ -1,0 +1,167 @@
+﻿@using App.BUSINES.Abstract
+@using App.ENTITIES.Concrete
+@{
+    ViewData["Title"] = "Services";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml";
+    var serviceTypes = ViewBag.ServiceTypes as List<string> ?? new List<string>();
+    var activeType = ViewBag.ActiveType as string ?? "";
+    var services = ViewBag.Services as List<Services> ?? new List<Services>();
+    var features = ViewBag.Features as List<Feature> ?? new List<Feature>();
+}
+<!-- Page Header Start -->
+<div class="container-fluid page-header mb-5 p-0" style="background-image: url(/img/carousel-bg-2.jpg);">
+    <div class="container-fluid page-header-inner py-5">
+        <div class="container text-center">
+            <h1 class="display-3 text-white mb-3 animated slideInDown">Services</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center text-uppercase">
+                    <li class="breadcrumb-item"><a asp-action="Index" asp-controller="Home">Home</a></li>
+                    <li class="breadcrumb-item"><a asp-action="Index" asp-controller="Home">Pages</a></li>
+                    <li class="breadcrumb-item text-white active" aria-current="page">Services</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+</div>
+<!-- Page Header End -->
+<!-- Service Start -->
+
+
+
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="text-primary text-uppercase">// Our Services //</h6>
+            <h1 class="mb-5">Explore Our Services</h1>
+        </div>
+
+        @if (!serviceTypes.Any())
+        {
+            <div class="alert alert-info">Heç bir xidmət tapılmadı.</div>
+        }
+        else
+        {
+            <div class="row g-4">
+                <!-- Sol – Kateqoriyalar (Pills) -->
+                <div class="col-lg-4">
+                    <div class="nav nav-pills d-flex flex-column me-4" id="service-tab" role="tablist">
+                        @foreach (var type in serviceTypes)
+                        {
+                            var isActive = type == activeType ? "active" : "";
+                            <button class="nav-link text-start p-4 mb-3 @isActive"
+                                    data-bs-toggle="pill"
+                                    data-bs-target="#tab-@type.Replace(" ", "")"
+                                    type="button">
+                                <i class="fa fa-cogs fa-2x me-3"></i>
+                                <h5 class="m-0">@type</h5>
+                            </button>
+                        }
+                    </div>
+                </div>
+
+                <!-- Sağ – Xidmətlər -->
+                <div class="col-lg-8">
+                    <div class="tab-content">
+                        @foreach (var type in serviceTypes)
+                        {
+                            var paneActive = type == activeType ? "show active" : "";
+                            <div class="tab-pane fade @paneActive" id="tab-@type.Replace(" ", "")">
+                                <div class="row g-4" id="services-container-@type.Replace(" ", "")">
+                                    @{
+                                        var typeServices = services.Where(s => s.ServiceType == type).ToList();
+                                    }
+                                    @foreach (var service in typeServices)
+                                    {
+                                        <div class="col-md-6" style="min-height: 350px;">
+                                            <div class="position-relative h-100">
+                                                @if (!string.IsNullOrEmpty(service.ImgPath))
+                                                {
+                                                    <img src="@service.ImgPath" class="position-absolute img-fluid w-100 h-100" style="object-fit: cover;" alt="@service.ServicesName">
+                                                }
+                                                else
+                                                {
+                                                    <img src="~/img/default-service.jpg" class="position-absolute img-fluid w-100 h-100" style="object-fit: cover;" alt="Default">
+                                                }
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h4>@service.ServicesName</h4>
+                                            <h5 class="text-primary">@service.Price AZN</h5>
+                                            <p><strong>Müddət:</strong> @service.DurationInMinutes dəqiqə</p>
+                                            <p>@service.Description</p>
+                                            @if (features.Any())
+                                            {
+                                                @foreach (var feature in features)
+                                                {
+                                                    <p><i class="fa fa-check text-success me-3"></i>@feature.Title</p>
+                                                }
+
+                                            }
+
+                                            <a asp-controller="Home"
+                                               asp-action="ServiceDetail"
+                                               asp-route-id="@service.Id"
+                                               class="btn btn-primary py-3 px-5 mt-3">
+                                                Read More <i class="fa fa-arrow-right ms-3"></i>
+                                            </a>
+                                        </div>
+
+                                    }
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+<!-- Service End -->
+
+
+<script>
+    document.querySelectorAll('#service-tab button').forEach(btn => {
+        btn.addEventListener('shown.bs.tab', function (e) {
+            const type = e.target.querySelector('h5').textContent.trim();
+            const cleaned = type.replace(/\s+/g, '');
+            const container = document.getElementById('services-container-' + cleaned);
+
+            if (container.innerHTML.trim() === '') {
+                fetch(`/Home/GetServicesByType?type=${encodeURIComponent(type)}`)
+                    .then(r => r.json())
+                    .then(data => {
+                        let html = '';
+                        
+                        data.services.forEach(s => {
+                            html += `
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img src="${s.imgPath || '/img/default-service.jpg'}"
+                                             class="position-absolute img-fluid w-100 h-100"
+                                             style="object-fit: cover;" alt="${s.servicesName}">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h4>${s.servicesName}</h4>
+                                    <h5 class="text-primary">${s.price} AZN</h5>
+                                    <p><strong>Müddət:</strong> ${s.durationInMinutes} dəqiqə</p>
+                                    <p>${s.description || ''}</p>
+                                    
+                                    ${data.features.map(f => `
+                                        <p><i class="fa fa-check text-success me-3"></i>${f.title}</p>
+                                    `).join('')}
+                                    
+                                    <a href="/Home/ServiceDetail/${s.id}" 
+                                       class="btn btn-primary py-3 px-5 mt-3">
+                                        Read More <i class="fa fa-arrow-right ms-3"></i>
+                                    </a>
+                                </div>`;
+                        });
+                        
+                        container.innerHTML = html;
+                    })
+                    .catch(err => console.error('Xəta:', err));
+            }
+        });
+    });
+</script>

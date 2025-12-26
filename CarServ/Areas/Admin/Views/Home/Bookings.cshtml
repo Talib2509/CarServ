@@ -1,0 +1,174 @@
+﻿@model List<App.ENTITIES.Concrete.Booking>
+@using Microsoft.AspNetCore.Mvc.Rendering
+@{
+    ViewData["Title"] = "Bookings";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <h3 class="title-5 m-b-35">Bookings</h3>
+        <div class="table-responsive table-responsive-data2">
+            <table class="table table-data2">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                      
+                        <th>Service</th>
+
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        foreach (var booking in Model)
+                        {
+                            <tr class="tr-shadow">
+                                <td>@booking.BookingId</td>
+                                <td>@booking.UserName</td>
+                               
+                                <td>@booking.ServiceName</td>
+
+                                <td>@booking.ServiceDate.ToString("yyyy-MM-dd HH:mm")</td>
+                                <td>
+                                    <form asp-action="UpdateStatus" method="post" class="d-inline">
+                                        <input type="hidden" name="bookingId" value="@booking.BookingId" />
+                                        <select name="status"
+                                                class="form-select form-select-sm"
+                                                asp-items="@(new SelectList(ViewBag.StatusList, booking.Status))"
+                                                onchange="this.form.submit()">
+                                        </select>
+
+                                    </form>
+                                </td>
+                                <td>
+                                    <div class="table-data-feature">
+                                        <!-- DETAIL GÖZ İKONU -->
+                                        <button type="button" class="item bg-light text-info"
+                                                onclick="loadBookingDetail(@booking.BookingId)"
+                                                data-bs-toggle="tooltip" title="Detallar">
+                                            <i class="zmdi zmdi-eye"></i>
+                                        </button>
+
+                                        <form asp-action="DeleteBooking" asp-route-id="@booking.BookingId" method="post" style="display:inline;"
+                                              onsubmit="return confirm('Əminsiniz? @booking.UserName -nin sifarişi silinsin?');">
+                                            <button type="submit" class="item bg-light text-danger" data-bs-toggle="tooltip" title="Sil">
+                                                <i class="zmdi zmdi-delete"></i>
+                                            </button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="spacer"></tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="8" class="text-center">No bookings found.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<!-- Booking Detail Modal -->
+<!-- Booking Detail Modal (English Version) -->
+<div class="modal fade" id="bookingDetailModal" tabindex="-1" aria-labelledby="bookingDetailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <!-- Header -->
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title fs-5" id="bookingDetailModalLabel">
+                    <i class="zmdi zmdi-assignment-check me-2"></i> Booking Details
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+                <div class="text-center mb-4">
+                    <i class="zmdi zmdi-car text-primary" style="font-size: 80px;"></i>
+                </div>
+
+                <table class="table table-bordered table-hover align-middle">
+                    <tbody>
+                       
+                        <tr>
+                            <th class="bg-light">Customer Name</th>
+                            <td id="detailUserName"></td>
+                        </tr>
+                        <tr>
+                            <th class="bg-light">Email Address</th>
+                            <td>
+                                <a href="mailto:" id="detailUserEmail" class="text-decoration-none"></a>
+                            </td>
+                        </tr>
+               
+                        <tr>
+                            <th class="bg-light">Service</th>
+                            <td id="detailServiceName" class="fw-semibold"></td>
+                        </tr>
+                        <tr>
+                            <th class="bg-light">Service Date & Time</th>
+                            <td id="detailServiceDate" class="text-info fw-medium"></td>
+                        </tr>
+                        <tr>
+                            <th class="bg-light">Status</th>
+                            <td id="detailStatus" class="text-info fw-medium"></td>
+                        </tr>
+
+                        <tr>
+                            <th class="bg-light">Description / Notes</th>
+                            <td id="detailDescription" class="text-muted fst-italic">-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Footer -->
+         
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        function loadBookingDetail(id) {
+            fetch(`/Admin/Home/GetBookingDetail?id=${id}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                    
+                        document.getElementById('detailUserName').textContent = data.userName;
+                        document.getElementById('detailUserEmail').textContent = data.userEmail;
+                        document.getElementById('detailUserEmail').href = 'mailto:' + data.userEmail;
+                    
+                        document.getElementById('detailServiceName').textContent = data.serviceName;
+                        document.getElementById('detailServiceDate').textContent = data.serviceDate;
+                        document.getElementById('detailStatus').innerHTML = data.status;
+                       
+                        document.getElementById('detailDescription').textContent = data.description;
+
+                        new bootstrap.Modal(document.getElementById('bookingDetailModal')).show();
+                    } else {
+                        alert(data.message || "Məlumat yüklənmədi!");
+                    }
+                })
+                .catch(err => {
+                    console.error(err);
+                    alert("Xəta baş verdi.");
+                });
+        }
+
+        // Tooltip aktivləşdir
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    </script>
+}

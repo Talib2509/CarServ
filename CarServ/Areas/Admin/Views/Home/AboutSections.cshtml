@@ -1,0 +1,445 @@
+﻿@{
+    ViewData["Title"] = "AboutSections";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    var aboutSections = Model as List<App.ENTITIES.Concrete.AboutSection>;
+}
+
+<div class="row mb-4">
+    <div class="col-lg-12 d-flex justify-content-between align-items-center">
+        <h1 class="h3 text-gray-800">About Sections Management</h1>
+        @if (aboutSections == null || !aboutSections.Any())
+        {
+            <button type="button" class="btn btn-success btn-lg shadow-sm" data-bs-toggle="modal" data-bs-target="#addAboutSectionModal">
+                <i class="zmdi zmdi-plus zmdi-hc-lg"></i> Add New About Section
+            </button>
+        }
+        else
+        {
+            <button type="button" class="btn btn-secondary btn-lg" disabled>
+                <i class="zmdi zmdi-block zmdi-hc-lg"></i> Yalnız 1 bölmə ola bilər
+            </button>
+            <small class="text-muted d-block mt-2">
+                Yeni əlavə etmək üçün mövcud bölməni silməlisiniz.
+            </small>
+        }
+    </div>
+</div>
+
+<div class="card shadow mb-4">
+    <div class="card-body">
+        <div class="table-responsive table-responsive-data2">
+            <table class="table table-data2 table-hover">
+                <thead class="text-primary">
+                    <tr>
+                        <th>Photo</th>
+                        <th>Main Title</th>
+                        <th>Experience Years</th>
+                        <th>Phone</th>
+                        <th>Address</th>
+                        <th width="150">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (aboutSections != null && aboutSections.Any())
+                    {
+                        foreach (var about in aboutSections)
+                        {
+                            <tr class="tr-shadow">
+                                <td>
+                                    <div class="avatar-rounded">
+                                        @if (!string.IsNullOrEmpty(about.ImgPath))
+                                        {
+                                            <img src="@about.ImgPath" alt="@about.MainTitle" class="rounded-circle shadow-sm">
+                                        }
+                                        else
+                                        {
+                                            <img src="/images/no-image.jpg" alt="No image" class="rounded-circle shadow-sm">
+                                        }
+                                    </div>
+                                </td>
+                                <td class="font-weight-bold">@about.MainTitle</td>
+                                <td>@about.ExperienceYears</td>
+                                <td>@about.Phone</td>
+                                <td>@(about.Address?.Length > 30 ? about.Address.Substring(0, 30) + "..." : about.Address)</td>
+                                <td>
+                                    <div class="table-data-feature">
+                                        <button type="button" class="item text-info"
+                                                onclick="loadAboutSectionDetail(@about.Id)"
+                                                data-bs-toggle="tooltip" title="View Details">
+                                            <i class="zmdi zmdi-eye"></i>
+                                        </button>
+                                        <button type="button" class="item text-warning"
+                                                onclick="loadEditModal(@about.Id)"
+                                                data-bs-toggle="tooltip" title="Edit">
+                                            <i class="zmdi zmdi-edit"></i>
+                                        </button>
+                                        <form asp-action="DeleteAboutSection" asp-route-id="@about.Id" method="post" style="display:inline;"
+                                              onsubmit="return confirm('Are you sure you want to delete @about.MainTitle?');">
+                                            <button type="submit" class="item text-danger" data-bs-toggle="tooltip" title="Delete">
+                                                <i class="zmdi zmdi-delete"></i>
+                                            </button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="spacer"></tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center py-5 text-muted">
+                                <i class="zmdi zmdi-account-box-o zmdi-hc-5x"></i><br><br>
+                                Heç bir bölmə tapılmadı.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<div class="row mb-4">
+    <div class="col-lg-12 d-flex justify-content-between align-items-center">
+        <h1 class="h3 text-gray-800">About Sections Management</h1>
+        @if (aboutSections == null || !aboutSections.Any())
+        {
+            <button type="button" class="btn btn-success btn-lg shadow-sm" data-bs-toggle="modal" data-bs-target="#addAboutSectionModal">
+                <i class="zmdi zmdi-plus zmdi-hc-lg"></i> Add New About Section
+            </button>
+        }
+        else
+        {
+            <button type="button" class="btn btn-secondary btn-lg" disabled>
+                <i class="zmdi zmdi-block zmdi-hc-lg"></i> Yalnız 1 bölmə ola bilər
+            </button>
+           
+        }
+    </div>
+</div>
+<!-- Add Modal -->
+<div class="modal fade" id="addAboutSectionModal" tabindex="-1" aria-labelledby="addAboutSectionModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <form asp-action="CreateAboutSection" enctype="multipart/form-data" method="post">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="addAboutSectionModalLabel">
+                        <i class="zmdi zmdi-account-plus"></i> Add New About Section
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Main Title <span class="text-danger">*</span></label>
+                            <input type="text" name="MainTitle" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Experience Years <span class="text-danger">*</span></label>
+                            <input type="number" name="ExperienceYears" class="form-control" required />
+                        </div>
+                    </div>
+
+                    <div class="mt-3">
+                        <label class="form-label">Description <span class="text-danger">*</span></label>
+                        <textarea name="Description" class="form-control" rows="5" required></textarea>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <h5 class="mb-3">Contact & Location Info</h5>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Address <span class="text-danger">*</span></label>
+                            <input type="text" name="Address" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Phone <span class="text-danger">*</span></label>
+                            <input type="text" name="Phone" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Weekdays Hours</label>
+                            <input type="text" name="WeekdaysHours" class="form-control" placeholder="e.g. 09:00 - 18:00" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Weekend Hours</label>
+                            <input type="text" name="WeekendHours" class="form-control" placeholder="e.g. 10:00 - 16:00" />
+                        </div>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <h5 class="mb-3">Social Links (optional)</h5>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Facebook URL</label>
+                            <input type="url" name="FacebookUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Twitter URL</label>
+                            <input type="url" name="TwitterUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">LinkedIn URL</label>
+                            <input type="url" name="LinkedInUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Instagram URL</label>
+                            <input type="url" name="InstagramUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Email</label>
+                            <input type="email" name="EmailUrl" class="form-control" placeholder="example@mail.com" />
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <label class="form-label">Photo (Recommended: 300x300px)</label>
+                        <input type="file" name="ImageFile" class="form-control" accept="image/*" />
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-success">
+                        <i class="zmdi zmdi-check"></i> Save
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Detail Modal -->
+<div class="modal fade" id="aboutSectionDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <div class="modal-header bg-info text-white">
+                <h5 class="modal-title">About Section Details</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="text-center mb-4">
+                    <img id="detailImg" src="/images/no-image.jpg" class="rounded-circle shadow" width="180" height="180" style="object-fit: cover;" />
+                </div>
+                <h4 id="detailMainTitle" class="text-center mb-1"></h4>
+                <p class="text-center text-primary fw-bold mb-4" id="detailExperienceYears"></p>
+                <p id="detailDescription" class="text-muted px-5 mb-4"></p>
+
+                <hr />
+
+                <div class="row text-center">
+                    <div class="col-md-4"><strong>Address:</strong> <span id="detailAddress"></span></div>
+                    <div class="col-md-4"><strong>Phone:</strong> <span id="detailPhone"></span></div>
+                    <div class="col-md-4"><strong>Weekdays:</strong> <span id="detailWeekdaysHours"></span></div>
+                    <div class="col-md-4"><strong>Weekend:</strong> <span id="detailWeekendHours"></span></div>
+                </div>
+
+                <hr />
+
+                <div class="text-center">
+                    <strong>Social Links:</strong><br />
+                    <a id="detailFacebook" href="#" target="_blank" class="mx-2"><i class="zmdi zmdi-facebook zmdi-hc-2x"></i></a>
+                    <a id="detailTwitter" href="#" target="_blank" class="mx-2"><i class="zmdi zmdi-twitter zmdi-hc-2x"></i></a>
+                    <a id="detailLinkedIn" href="#" target="_blank" class="mx-2"><i class="zmdi zmdi-linkedin zmdi-hc-2x"></i></a>
+                    <a id="detailInstagram" href="#" target="_blank" class="mx-2"><i class="zmdi zmdi-instagram zmdi-hc-2x"></i></a>
+                    <a id="detailEmail" href="#" target="_blank" class="mx-2"><i class="zmdi zmdi-email zmdi-hc-2x"></i></a>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Edit Modal -->
+<div class="modal fade" id="editAboutSectionModal" tabindex="-1">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <form asp-action="UpdateAboutSection" enctype="multipart/form-data" method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="Id" id="editId" />
+
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title">About bölməsini redaktə et</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <img id="editCurrentImage" src="/images/no-image.jpg" class="rounded-circle shadow" width="150" height="150" style="object-fit: cover;" />
+                        <div class="mt-3">
+                            <input type="file" name="ImageFile" class="form-control" accept="image/*" />
+                            <small class="text-muted">Şəkil dəyişmək istəmirsinizsə boş buraxın</small>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label>Main Title <span class="text-danger">*</span></label>
+                            <input type="text" name="MainTitle" id="editMainTitle" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Experience Years <span class="text-danger">*</span></label>
+                            <input type="number" name="ExperienceYears" id="editExperienceYears" class="form-control" required />
+                        </div>
+                    </div>
+
+                    <div class="mt-3">
+                        <label>Description <span class="text-danger">*</span></label>
+                        <textarea name="Description" id="editDescription" class="form-control" rows="5" required></textarea>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <h5>Contact & Location Info</h5>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label>Address <span class="text-danger">*</span></label>
+                            <input type="text" name="Address" id="editAddress" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Phone <span class="text-danger">*</span></label>
+                            <input type="text" name="Phone" id="editPhone" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Weekdays Hours</label>
+                            <input type="text" name="WeekdaysHours" id="editWeekdaysHours" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Weekend Hours</label>
+                            <input type="text" name="WeekendHours" id="editWeekendHours" class="form-control" />
+                        </div>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <h5>Social Links</h5>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label>Facebook URL</label>
+                            <input type="url" name="FacebookUrl" id="editFacebookUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Twitter URL</label>
+                            <input type="url" name="TwitterUrl" id="editTwitterUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label>LinkedIn URL</label>
+                            <input type="url" name="LinkedInUrl" id="editLinkedInUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Instagram URL</label>
+                            <input type="url" name="InstagramUrl" id="editInstagramUrl" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Email</label>
+                            <input type="email" name="EmailUrl" id="editEmailUrl" class="form-control" />
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Ləğv et</button>
+                    <button type="submit" class="btn btn-warning">Yenilə</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    .avatar-rounded img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border: 3px solid #fff;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+        .avatar-rounded img:hover {
+            transform: scale(1.15);
+        }
+
+    .table-data-feature .item {
+        margin: 0 4px;
+    }
+</style>
+
+@section Scripts {
+    <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+
+        function loadEditModal(id) {
+            fetch(`/Admin/Home/EditAboutSection?id=${id}`)
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('editId').value = data.id;
+                        document.getElementById('editMainTitle').value = data.mainTitle;
+                        document.getElementById('editExperienceYears').value = data.experienceYears;
+                        document.getElementById('editDescription').value = data.description || '';
+                        document.getElementById('editAddress').value = data.address || '';
+                        document.getElementById('editPhone').value = data.phone || '';
+                        document.getElementById('editWeekdaysHours').value = data.weekdaysHours || '';
+                        document.getElementById('editWeekendHours').value = data.weekendHours || '';
+                        document.getElementById('editFacebookUrl').value = data.facebookUrl || '';
+                        document.getElementById('editTwitterUrl').value = data.twitterUrl || '';
+                        document.getElementById('editLinkedInUrl').value = data.linkedInUrl || '';
+                        document.getElementById('editInstagramUrl').value = data.instagramUrl || '';
+                        document.getElementById('editEmailUrl').value = data.emailUrl || '';
+                        document.getElementById('editCurrentImage').src = data.currentImage || '/images/no-image.jpg';
+                        new bootstrap.Modal(document.getElementById('editAboutSectionModal')).show();
+                    } else {
+                        alert("About section not found!");
+                    }
+                })
+                .catch(err => {
+                    console.error(err);
+                    alert("Error loading data.");
+                });
+        }
+
+        function loadAboutSectionDetail(id) {
+            fetch(`/Admin/Home/GetAboutSectionDetail?id=${id}`)
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('detailImg').src = data.imgPath || '/images/no-image.jpg';
+                        document.getElementById('detailMainTitle').textContent = data.mainTitle;
+                        document.getElementById('detailExperienceYears').textContent = data.experienceYears + " Years";
+                        document.getElementById('detailDescription').textContent = data.description || '–';
+
+                        document.getElementById('detailAddress').textContent = data.address || '–';
+                        document.getElementById('detailPhone').textContent = data.phone || '–';
+                        document.getElementById('detailWeekdaysHours').textContent = data.weekdaysHours || '–';
+                        document.getElementById('detailWeekendHours').textContent = data.weekendHours || '–';
+
+                        const fb = document.getElementById('detailFacebook');
+                        if (data.facebookUrl) { fb.href = data.facebookUrl; fb.style.display = 'inline'; } else fb.style.display = 'none';
+
+                        const tw = document.getElementById('detailTwitter');
+                        if (data.twitterUrl) { tw.href = data.twitterUrl; tw.style.display = 'inline'; } else tw.style.display = 'none';
+
+                        const li = document.getElementById('detailLinkedIn');
+                        if (data.linkedInUrl) { li.href = data.linkedInUrl; li.style.display = 'inline'; } else li.style.display = 'none';
+
+                        const ig = document.getElementById('detailInstagram');
+                        if (data.instagramUrl) { ig.href = data.instagramUrl; ig.style.display = 'inline'; } else ig.style.display = 'none';
+                                const em = document.getElementById('detailEmail');
+        if (data.emailUrl) {
+            em.href = 'mailto:' + data.emailUrl;
+            em.style.display = 'inline';
+        } else {
+            em.style.display = 'none';
+        }
+                        new bootstrap.Modal(document.getElementById('aboutSectionDetailModal')).show();
+                    } else {
+                        alert(data.message || "Error!");
+                    }
+                });
+        }
+    </script>
+}

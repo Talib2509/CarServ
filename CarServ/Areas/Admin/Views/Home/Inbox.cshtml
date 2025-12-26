@@ -1,0 +1,42 @@
+﻿@model List<App.ENTITIES.Concrete.Inbox>
+
+@{
+    ViewData["Title"] = "Inbox";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="page-container">
+    <div class="main-content">
+        <div class="section__content section__content--p30">
+            <div class="container-fluid">
+                <h2 class="mb-4">Inbox Messages</h2>
+
+                <div class="au-card au-card--no-shadow au-card--no-pad m-b-40">
+                    <div class="au-task js-list-load">
+                        <div class="au-task-list js-scrollbar3">
+                            @if (Model != null && Model.Any())
+                            {
+                                foreach (var msg in Model)
+                                {
+                                    <div class="au-task__item au-task__item--primary">
+                                        <div class="au-task__item-inner">
+                                            <h5 class="task">@msg.Subject</h5>
+                                            <span class="time">@msg.MesageTime.ToString("dd MMM yyyy HH:mm")</span>
+                                            <p><strong>@msg.UserName</strong> - @msg.UserEmail</p>
+                                            <p>@msg.Body</p>
+                                        </div>
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <p>No messages found.</p>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

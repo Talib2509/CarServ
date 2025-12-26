@@ -1,0 +1,237 @@
+﻿@{
+    ViewData["Title"] = "Features";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    var features = Model as List<App.ENTITIES.Concrete.Feature>;
+}
+<div class="card shadow mb-4">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover table-data2">
+                <thead class="text-primary">
+                    <tr>
+                        <th>Icon</th>
+                        <th>Title</th>
+                        
+                        <th width="180">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (features != null && features.Any())
+                    {
+                        foreach (var item in features)
+                        {
+                            <tr>
+                                <td><i class="@item.Icon" style="font-size: 28px;"></i></td>
+                                <td class="font-weight-bold">@item.Title</td>
+                            
+                                <td>
+                                    <div class="table-data-feature">
+                                        <button type="button" class="item bg-light text-info"
+                                                onclick="openDetailModal(@item.Id, '@Html.Encode(item.Icon)', '@Html.Encode(item.Title)', '@Html.Encode(item.Description)')"
+                                                data-bs-toggle="tooltip" title="Detail">
+                                            <i class="zmdi zmdi-eye"></i>
+                                        </button>
+
+                                        <button type="button" class="item bg-light text-warning"
+                                                onclick="loadEditModal(@item.Id)"
+                                                data-bs-toggle="tooltip" title="Edit">
+                                            <i class="zmdi zmdi-edit"></i>
+                                        </button>
+
+                                        <form asp-action="DeleteFeature" asp-route-id="@item.Id" method="post" style="display:inline;"
+                                              onsubmit="return confirm('Əminsiniz? @item.Title silinsin?');">
+                                            <button type="submit" class="item bg-light text-danger" data-bs-toggle="tooltip" title="Delete">
+                                                <i class="zmdi zmdi-delete"></i>
+                                            </button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="4" class="text-center py-5 text-muted">
+                                <i class="zmdi zmdi-info-outline zmdi-hc-5x"></i><br><br>
+                                Heç bir feature tapılmadı.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<!-- Add Technician Modal -->
+<div class="modal fade" id="addTechnicianModal" tabindex="-1" aria-labelledby="addTechnicianModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="CreateFeature" enctype="multipart/form-data" method="post">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="addTechnicianModalLabel">
+                        <i class="zmdi zmdi-account-plus"></i> Add New Technician
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Adi daxil edin <span class="text-danger">*</span></label>
+                            <input type="text" name="Title" class="form-control" required placeholder="e.g. Expert Workers" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Iconun class  adini daxil edin meselen fas fa-table <span class="text-danger">*</span></label>
+                            <input type="text" name="Icon" class="form-control" required placeholder="e.g. fas fa-table" />
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <label class="form-label">Description <span class="text-danger">*</span></label>
+                        <textarea name="Description" class="form-control" rows="4" required placeholder="Diam dolor diam ipsum sit amet diam et eos erat ipsum..."></textarea>
+                    </div>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-success">
+                        <i class="zmdi zmdi-check"></i> Save TFeauture
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="row mb-4">
+    <div class="col-lg-12 d-flex justify-content-between align-items-center">
+
+        <!-- Add New Technician Button -->
+        <button type="button" class="btn btn-success btn-lg shadow-sm" data-bs-toggle="modal" data-bs-target="#addTechnicianModal">
+            <i class="zmdi zmdi-plus zmdi-hc-lg"></i> Add New Feature
+        </button>
+    </div>
+</div>
+
+
+<!-- Add Feature Modal -->
+<div class="modal fade" id="addFeatureModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="CreateFeature" enctype="multipart/form-data" method="post">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">Add New Feature</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label>Title <span class="text-danger">*</span></label>
+                            <input type="text" name="Title" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Icon Class <span class="text-danger">*</span></label>
+                            <input type="text" name="Icon" class="form-control" required placeholder="e.g. fas fa-car" />
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <label>Description <span class="text-danger">*</span></label>
+                        <textarea name="Description" class="form-control" rows="5" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-success">Save Feature</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Edit Feature Modal -->
+<div class="modal fade" id="editFeatureModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="UpdateFeature" method="post">
+                <input type="hidden" name="Id" id="editId" />
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title">Edit Feature</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label>Title <span class="text-danger">*</span></label>
+                            <input type="text" name="Title" id="editTitle" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Icon Class <span class="text-danger">*</span></label>
+                            <input type="text" name="Icon" id="editIcon" class="form-control" required />
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <label>Description <span class="text-danger">*</span></label>
+                        <textarea name="Description" id="editDescription" class="form-control" rows="5" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-warning">Update Feature</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Detail Modal -->
+<div class="modal fade" id="detailFeatureModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-info text-white">
+                <h5 class="modal-title">Feature Detail</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="text-center mb-4">
+                    <i id="detailIcon" style="font-size: 80px;"></i>
+                </div>
+                <h4 id="detailTitle" class="text-center mb-3"></h4>
+                <p id="detailDescription" class="text-muted"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function loadEditModal(id) {
+            fetch(`/Admin/Home/EditFeature?id=${id}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('editId').value = data.id;
+                        document.getElementById('editTitle').value = data.title;
+                        document.getElementById('editIcon').value = data.icon;
+                        document.getElementById('editDescription').value = data.description;
+                        new bootstrap.Modal(document.getElementById('editFeatureModal')).show();
+                    } else {
+                        alert(data.message);
+                    }
+                });
+        }
+
+        function openDetailModal(id, icon, title, description) {
+            document.getElementById('detailIcon').className = icon;
+            document.getElementById('detailTitle').textContent = title;
+            document.getElementById('detailDescription').textContent = description;
+            new bootstrap.Modal(document.getElementById('detailFeatureModal')).show();
+        }
+
+        // Tooltip aktivləşdir
+        var tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        tooltipTriggerList.forEach(function (tooltipTriggerEl) {
+            new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    </script>
+}

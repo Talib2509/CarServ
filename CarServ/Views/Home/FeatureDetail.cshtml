@@ -1,0 +1,102 @@
+﻿@using App.ENTITIES.Concrete
+@{
+    ViewData["Title"] = Model.Title;
+    Layout = "~/Views/Shared/_HomeLayout.cshtml";
+    var feature = Model as Feature;
+    var otherFeatures = ViewBag.OtherFeatures as List<Feature> ?? new List<Feature>();
+}
+
+<!-- Page Header Start -->
+<div class="container-fluid page-header mb-5 p-0" style="background-image: url(/img/carousel-bg-1.jpg);">
+    <div class="container-fluid page-header-inner py-5">
+        <div class="container text-center">
+            <h1 class="display-3 text-white mb-3 animated slideInDown">@feature.Title</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center text-uppercase">
+                    <li class="breadcrumb-item"><a asp-action="Index">Home</a></li>
+                    <li class="breadcrumb-item"><a asp-action="Index">Pages</a></li>
+                    <li class="breadcrumb-item text-white active" aria-current="page">@feature.Title</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+</div>
+<!-- Page Header End -->
+<!-- Feature Detail Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Sol tərəf - Şəkil -->
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="position-relative h-100">
+                  
+
+                    @if (!string.IsNullOrEmpty(feature.Icon))
+                    {
+                        <div class="position-absolute start-50 top-50 translate-middle text-primary" style="font-size: 80px; opacity: 0.1;">
+                            <i class="@feature.Icon"></i>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <!-- Sağ tərəf - Məlumat -->
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                <h6 class="text-primary text-uppercase mb-3">// Our Advantages //</h6>
+                <h1 class="mb-4">@feature.Title</h1>
+                <p class="mb-4 fs-5">@feature.Description</p>
+
+                @if (!string.IsNullOrEmpty(feature.Icon))
+                {
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="@feature.Icon text-primary me-3" style="font-size: 50px;"></i>
+                        <h3 class="mb-0">@feature.Title</h3>
+                    </div>
+                }
+
+                <div class="row g-4 mb-5">
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center border-start border-5 border-primary ps-4">
+                            <i class="fa fa-check-circle text-primary me-3" style="font-size: 28px;"></i>
+                            <h5>Customer satisfaction</h5>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center border-start border-5 border-primary ps-4">
+                            <i class="fa fa-award text-primary me-3" style="font-size: 28px;"></i>
+                            <h5>Quality Service</h5>
+                        </div>
+                    </div>
+                </div>
+
+               
+            </div>
+        </div>
+
+        <!-- Digər Üstünlüklər -->
+        @if (otherFeatures.Any())
+        {
+            <div class="row g-4 mt-5">
+                <div class="text-center">
+                    <h2 class="mb-5">  Other Our Advantages</h2>
+                </div>
+                @foreach (var item in otherFeatures)
+                {
+                    <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                        <a asp-action="FeatureDetail" asp-route-id="@item.Id" class="text-decoration-none">
+                            <div class="service-item rounded overflow-hidden text-center p-4 border" style="transition: all 0.3s;">
+                                @if (!string.IsNullOrEmpty(item.Icon))
+                                {
+                                    <i class="@item.Icon text-primary mb-3" style="font-size: 50px;"></i>
+                                }
+                                <h5 class="mb-3">@item.Title</h5>
+                                <p class="text-muted">@(item.Description?.Length > 80 ? item.Description.Substring(0, 80) + "..." : item.Description)</p>
+                            </div>
+                        </a>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+</div>
+<!-- Feature Detail End -->

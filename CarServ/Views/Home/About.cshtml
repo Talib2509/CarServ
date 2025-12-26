@@ -1,0 +1,327 @@
+﻿@using App.ENTITIES.Concrete
+@{
+    ViewData["Title"] = "About";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml";
+    var serviceTypes = ViewBag.ServiceTypes as List<string> ?? new List<string>();
+    var activeType = ViewBag.ActiveType as string ?? "";
+    var services = ViewBag.Services as List<Services> ?? new List<Services>();
+    var technicians = ViewBag.Technicians as List<Technicians> ?? new List<Technicians>();
+    var testmonials = ViewBag.Testmonial as List<Testimonial> ?? new List<Testimonial>();
+    var features = ViewBag.Features as List<Feature> ?? new List<Feature>();
+    var aboutSections = ViewBag.AboutSections as List<AboutSection> ?? new List<AboutSection>();    
+}
+<!-- Page Header Start -->
+<div class="container-fluid page-header mb-5 p-0" style="background-image: url(/img/carousel-bg-1.jpg);">
+    <div class="container-fluid page-header-inner py-5">
+        <div class="container text-center">
+            <h1 class="display-3 text-white mb-3 animated slideInDown">About Us</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center text-uppercase">
+                    <li class="breadcrumb-item"><a asp-action="Index" asp-controller="Home">Home</a></li>
+                    <li class="breadcrumb-item"><a asp-action="Index" asp-controller="Home">Pages</a></li>
+                    <li class="breadcrumb-item text-white active" aria-current="page">About</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+</div>
+<!-- Page Header End -->
+<!-- Service Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-4">
+            @if (features.Any())
+            {
+                @foreach (var feature in features)
+                {
+                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="d-flex py-5 px-4">
+                            <i class="@feature.Icon"></i>
+                            <div class="ps-4">
+                                <h5 class="mb-3">@feature.Title</h5>
+                                <p>@feature.Description</p>
+                                <a asp-controller="Home"
+                                   asp-action="FeatureDetail"
+                                   asp-route-id="@feature.Id"
+                                   class="text-secondary border-bottom">
+                                    Read More <i class="fa fa-arrow-right ms-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="col-12 text-center py-5">
+                    <p class="text-muted">Servis yoxdur</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+<!-- Service End -->
+<!-- Advantages Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+
+        @foreach (var aboutSection in aboutSections)
+        {
+            <div class="row g-5">
+                <div class="col-lg-6 pt-4" style="min-height: 400px;">
+                    <div class="position-relative h-100 wow fadeIn" data-wow-delay="0.1s">
+                        <img class="position-absolute img-fluid w-100 h-100" src="@aboutSection.ImgPath" style="object-fit: cover;" alt="">
+                        <div class="position-absolute top-0 end-0 mt-n4 me-n4 py-4 px-5" style="background: rgba(0, 0, 0, .08);">
+                            <h1 class="display-4 text-white mb-0">@aboutSection.ExperienceYears <span class="fs-4">Years</span></h1>
+                            <h4 class="text-white">Experience</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h6 class="text-primary text-uppercase">// About Us //</h6>
+                    <h1 class="mb-4">
+                        @aboutSection.MainTitle
+                    </h1>
+                    <p class="mb-4">@aboutSection.Description</p>
+                    <div class="row g-4 mb-3 pb-3">
+                        @if (features != null && features.Any())
+                        {
+                            int index = 1;
+                            foreach (var feature in features)
+                            {
+                                <div class="col-12 wow fadeIn" data-wow-delay="0.@(index)s">
+                                    <div class="d-flex">
+                                        <div class="bg-light d-flex flex-shrink-0 align-items-center justify-content-center mt-1"
+                                             style="width: 45px; height: 45px;">
+                                            <span class="fw-bold text-secondary">@index.ToString("D2")</span>
+                                        </div>
+                                        <div class="ps-3">
+                                            <h6>@feature.Title</h6>
+                                            <span>@feature.Description</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                index++;
+                            }
+                        }
+                        else
+                        {
+                            <p class="text-muted">No features available.</p>
+                        }
+
+                    </div>
+                  
+                </div>
+            </div>
+        }
+
+
+    </div>
+</div>
+
+<!-- Advantages End -->
+<!-- Fact Start -->
+<div class="container-fluid fact bg-dark my-5 py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.1s">
+                <i class="fa fa-check fa-2x text-white mb-3"></i>
+                <h2 class="text-white mb-2" data-toggle="counter-up">1234</h2>
+                <p class="text-white mb-0">Years Experience</p>
+            </div>
+            <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.3s">
+                <i class="fa fa-users-cog fa-2x text-white mb-3"></i>
+                <h2 class="text-white mb-2" data-toggle="counter-up">1234</h2>
+                <p class="text-white mb-0">Expert Technicians</p>
+            </div>
+            <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.5s">
+                <i class="fa fa-users fa-2x text-white mb-3"></i>
+                <h2 class="text-white mb-2" data-toggle="counter-up">1234</h2>
+                <p class="text-white mb-0">Satisfied Clients</p>
+            </div>
+            <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.7s">
+                <i class="fa fa-car fa-2x text-white mb-3"></i>
+                <h2 class="text-white mb-2" data-toggle="counter-up">1234</h2>
+                <p class="text-white mb-0">Compleate Projects</p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Fact End -->
+<!-- Team Start -->
+<div class="container-xxl py-5 bg-light">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="text-primary text-uppercase">// Our Team //</h6>
+            <h1 class="mb-5">Our Expert Technicians</h1>
+        </div>
+        <div class="row g-4">
+            @if (technicians.Any())
+            {
+                @foreach (var tech in technicians)
+                {
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="team-item rounded overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="@(string.IsNullOrEmpty(tech.ImgPath) ? "/img/default-tech.jpg" : tech.ImgPath)" alt="@tech.Name">
+                                <div class="team-overlay position-absolute start-0 top-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                    <div class="d-flex">
+                                        <a class="btn btn-square mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn btn-square mx-1" href="#"><i class="fab fa-twitter"></i></a>
+                                        <a class="btn btn-square mx-1" href="#"><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-light text-center p-4">
+                                <h5 class="fw-bold mb-0">@tech.Name</h5>
+                                <small>@tech.Profesion</small>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="col-12 text-center py-5">
+                    <p class="text-muted">Hələ ki, usta əlavə edilməyib.</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+<!-- Team End -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="text-primary text-uppercase">// Our Services //</h6>
+            <h1 class="mb-5">Explore Our Services</h1>
+        </div>
+
+        @if (!serviceTypes.Any())
+        {
+            <div class="alert alert-info">Heç bir xidmət tapılmadı.</div>
+        }
+        else
+        {
+            <div class="row g-4">
+                <!-- Sol – Kateqoriyalar (Pills) -->
+                <div class="col-lg-4">
+                    <div class="nav nav-pills d-flex flex-column me-4" id="service-tab" role="tablist">
+                        @foreach (var type in serviceTypes)
+                        {
+                            var isActive = type == activeType ? "active" : "";
+                            <button class="nav-link text-start p-4 mb-3 @isActive"
+                                    data-bs-toggle="pill"
+                                    data-bs-target="#tab-@type.Replace(" ", "")"
+                                    type="button">
+                                <i class="fa fa-cogs fa-2x me-3"></i>
+                                <h5 class="m-0">@type</h5>
+                            </button>
+                        }
+                    </div>
+                </div>
+
+                <!-- Sağ – Xidmətlər -->
+                <div class="col-lg-8">
+                    <div class="tab-content">
+                        @foreach (var type in serviceTypes)
+                        {
+                            var paneActive = type == activeType ? "show active" : "";
+                            <div class="tab-pane fade @paneActive" id="tab-@type.Replace(" ", "")">
+                                <div class="row g-4" id="services-container-@type.Replace(" ", "")">
+                                    @{
+                                        var typeServices = services.Where(s => s.ServiceType == type).ToList();
+                                    }
+                                    @foreach (var service in typeServices)
+                                    {
+                                        <div class="col-md-6" style="min-height: 350px;">
+                                            <div class="position-relative h-100">
+                                                @if (!string.IsNullOrEmpty(service.ImgPath))
+                                                {
+                                                    <img src="@service.ImgPath" class="position-absolute img-fluid w-100 h-100" style="object-fit: cover;" alt="@service.ServicesName">
+                                                }
+                                                else
+                                                {
+                                                    <img src="~/img/default-service.jpg" class="position-absolute img-fluid w-100 h-100" style="object-fit: cover;" alt="Default">
+                                                }
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h4>@service.ServicesName</h4>
+                                            <h5 class="text-primary">@service.Price AZN</h5>
+                                            <p><strong>Müddət:</strong> @service.DurationInMinutes dəqiqə</p>
+                                            <p>@service.Description</p>
+                                            @if (features.Any())
+                                            {
+                                                @foreach (var feature in features)
+                                                {
+                                                    <p><i class="fa fa-check text-success me-3"></i>@feature.Title</p>
+                                                }
+
+                                            }
+
+                                            <a asp-controller="Home"
+                                               asp-action="ServiceDetail"
+                                               asp-route-id="@service.Id"
+                                               class="btn btn-primary py-3 px-5 mt-3">
+                                                Read More <i class="fa fa-arrow-right ms-3"></i>
+                                            </a>
+                                        </div>
+
+                                    }
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<script>
+    document.querySelectorAll('#service-tab button').forEach(btn => {
+        btn.addEventListener('shown.bs.tab', function (e) {
+            const type = e.target.querySelector('h5').textContent.trim();
+            const cleaned = type.replace(/\s+/g, '');
+            const container = document.getElementById('services-container-' + cleaned);
+
+            if (container.innerHTML.trim() === '') {
+                fetch(`/Home/GetServicesByType?type=${encodeURIComponent(type)}`)
+                    .then(r => r.json())
+                    .then(data => {
+                        let html = '';
+
+                        data.services.forEach(s => {
+                            html += `
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img src="${s.imgPath || '/img/default-service.jpg'}"
+                                             class="position-absolute img-fluid w-100 h-100"
+                                             style="object-fit: cover;" alt="${s.servicesName}">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h4>${s.servicesName}</h4>
+                                    <h5 class="text-primary">${s.price} AZN</h5>
+                                    <p><strong>Müddət:</strong> ${s.durationInMinutes} dəqiqə</p>
+                                    <p>${s.description || ''}</p>
+
+                                    ${data.features.map(f => `
+                                        <p><i class="fa fa-check text-success me-3"></i>${f.title}</p>
+                                    `).join('')}
+
+                                    <a href="/Home/ServiceDetail/${s.id}"
+                                       class="btn btn-primary py-3 px-5 mt-3">
+                                        Read More <i class="fa fa-arrow-right ms-3"></i>
+                                    </a>
+                                </div>`;
+                        });
+
+                        container.innerHTML = html;
+                    })
+                    .catch(err => console.error('Xəta:', err));
+            }
+        });
+    });
+</script>
